@@ -1,0 +1,162 @@
+{
+  "environment": {
+    "all_redacted": {},
+    "important": {},
+    "omitted": [
+      "full_process_environment"
+    ],
+    "publication_sanitized": true
+  },
+  "generated_at_utc": "2026-08-15T02:06:08.991032+00:00",
+  "host_container_source_hashes": [
+    {
+      "file": "panda_moveit.launch.py",
+      "same": true
+    },
+    {
+      "file": "vla_adapter.cpp",
+      "same": true
+    },
+    {
+      "file": "vla_adapter.hpp",
+      "same": true
+    }
+  ],
+  "identity": {
+    "container": {
+      "containerenv": false,
+      "detected": false,
+      "dockerenv": false
+    }
+  },
+  "interface_hashes": {
+    "control_msgs/action/FollowJointTrajectory": {
+      "terminal2": "75db4364deaad63620fbb9267a7ddd1757c5f41ce9cbc72b8bf3e27218af13fa",
+      "terminal3": "75db4364deaad63620fbb9267a7ddd1757c5f41ce9cbc72b8bf3e27218af13fa",
+      "terminal4": "75db4364deaad63620fbb9267a7ddd1757c5f41ce9cbc72b8bf3e27218af13fa",
+      "terminal5": "75db4364deaad63620fbb9267a7ddd1757c5f41ce9cbc72b8bf3e27218af13fa"
+    },
+    "geometry_msgs/msg/Pose": {
+      "terminal2": "4d999f7829bb1278e5b243a65dabfc2bb30c80da92f7c80842ca35a240a02783",
+      "terminal3": "4d999f7829bb1278e5b243a65dabfc2bb30c80da92f7c80842ca35a240a02783",
+      "terminal4": "4d999f7829bb1278e5b243a65dabfc2bb30c80da92f7c80842ca35a240a02783",
+      "terminal5": "4d999f7829bb1278e5b243a65dabfc2bb30c80da92f7c80842ca35a240a02783"
+    },
+    "sensor_msgs/msg/JointState": {
+      "terminal2": "3c6cb4f9a352497d4b34a1c8f872ba2bcacddadee544241ba018e0533264fc76",
+      "terminal3": "3c6cb4f9a352497d4b34a1c8f872ba2bcacddadee544241ba018e0533264fc76",
+      "terminal4": "3c6cb4f9a352497d4b34a1c8f872ba2bcacddadee544241ba018e0533264fc76",
+      "terminal5": "3c6cb4f9a352497d4b34a1c8f872ba2bcacddadee544241ba018e0533264fc76"
+    },
+    "std_msgs/msg/String": {
+      "terminal2": "c30c8dddcaaac7a5ce7f80ef5f080c58d02a15d914c80ff62048ca848914da55",
+      "terminal3": "c30c8dddcaaac7a5ce7f80ef5f080c58d02a15d914c80ff62048ca848914da55",
+      "terminal4": "c30c8dddcaaac7a5ce7f80ef5f080c58d02a15d914c80ff62048ca848914da55",
+      "terminal5": "c30c8dddcaaac7a5ce7f80ef5f080c58d02a15d914c80ff62048ca848914da55"
+    },
+    "trajectory_msgs/msg/JointTrajectory": {
+      "terminal2": "90a8a55015e9d46cea9d2adf10ad5b10425c056715adffb1919e3169679e1d06",
+      "terminal3": "90a8a55015e9d46cea9d2adf10ad5b10425c056715adffb1919e3169679e1d06",
+      "terminal4": "90a8a55015e9d46cea9d2adf10ad5b10425c056715adffb1919e3169679e1d06",
+      "terminal5": "90a8a55015e9d46cea9d2adf10ad5b10425c056715adffb1919e3169679e1d06"
+    }
+  },
+  "issues": [],
+  "overall_status": "PASS",
+  "publication_sanitization": {
+    "full_process_environment_removed": true,
+    "identity_fields_removed_count": 5,
+    "path_placeholders": [
+      "${CONVEY_ISAACLAB_ROOT}",
+      "${CONVEY_MOVEIT_ROOT}",
+      "${HOME}"
+    ],
+    "schema": "convey-public-environment-snapshot-v1"
+  },
+  "reports_present": [
+    "terminal1",
+    "terminal2",
+    "terminal3",
+    "terminal4",
+    "terminal5"
+  ],
+  "rmw_implementation": {
+    "terminal1": "rmw_fastrtps_cpp",
+    "terminal2": "rmw_fastrtps_cpp",
+    "terminal3": "rmw_fastrtps_cpp",
+    "terminal4": "rmw_fastrtps_cpp",
+    "terminal5": "rmw_fastrtps_cpp"
+  },
+  "role_matrix": {
+    "terminal1": {
+      "conda_env": "isaacsim_51",
+      "container": false,
+      "cwd": "${CONVEY_ISAACLAB_ROOT}",
+      "python_executable": "${HOME}/anaconda3/envs/isaacsim_51/bin/python3",
+      "python_version": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+      "rmw_implementation": "rmw_fastrtps_cpp",
+      "ros_distro": "humble",
+      "ros_domain_id": "229",
+      "ros_localhost_only": "0"
+    },
+    "terminal2": {
+      "conda_env": null,
+      "container": false,
+      "cwd": "${CONVEY_ISAACLAB_ROOT}",
+      "python_executable": "/usr/bin/python3",
+      "python_version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+      "rmw_implementation": "rmw_fastrtps_cpp",
+      "ros_distro": "humble",
+      "ros_domain_id": "229",
+      "ros_localhost_only": "0"
+    },
+    "terminal3": {
+      "conda_env": null,
+      "container": true,
+      "cwd": "/root/ws_moveit",
+      "python_executable": "/usr/bin/python3",
+      "python_version": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+      "rmw_implementation": "rmw_fastrtps_cpp",
+      "ros_distro": "rolling",
+      "ros_domain_id": "229",
+      "ros_localhost_only": "0"
+    },
+    "terminal4": {
+      "conda_env": "env_isaaclab",
+      "container": false,
+      "cwd": "${CONVEY_ISAACLAB_ROOT}",
+      "python_executable": "${HOME}/anaconda3/envs/env_isaaclab/bin/python3",
+      "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "rmw_implementation": "rmw_fastrtps_cpp",
+      "ros_distro": "humble",
+      "ros_domain_id": "229",
+      "ros_localhost_only": "0"
+    },
+    "terminal5": {
+      "conda_env": null,
+      "container": false,
+      "cwd": "${CONVEY_ISAACLAB_ROOT}",
+      "python_executable": "/usr/bin/python3",
+      "python_version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+      "rmw_implementation": "rmw_fastrtps_cpp",
+      "ros_distro": "humble",
+      "ros_domain_id": "229",
+      "ros_localhost_only": "0"
+    }
+  },
+  "ros_domain_id": {
+    "terminal1": "229",
+    "terminal2": "229",
+    "terminal3": "229",
+    "terminal4": "229",
+    "terminal5": "229"
+  },
+  "ros_localhost_only": {
+    "terminal1": "0",
+    "terminal2": "0",
+    "terminal3": "0",
+    "terminal4": "0",
+    "terminal5": "0"
+  },
+  "schema": "convey-terminal-environment-comparison-v1"
+}

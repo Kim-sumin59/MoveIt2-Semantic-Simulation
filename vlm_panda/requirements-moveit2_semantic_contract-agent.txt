@@ -1,0 +1,15 @@
+# Reference Python packages for the terminal-4/Q4 inference environment.
+# These versions were observed in environment_snapshots/.../terminal4.json.
+# Install Isaac Sim and ROS 2 Humble separately; do not pip-install them here.
+# The CUDA build of torch/torchvision must match the local NVIDIA driver.
+numpy==1.26.4
+scipy==1.15.3
+open3d==0.19.0
+opencv-python==4.11.0.86
+Pillow==12.1.1
+PyYAML==6.0.3
+scikit-learn==1.7.2
+huggingface-hub==0.36.2
+transformers==4.57.6
+torch==2.7.0
+torchvision==0.22.0

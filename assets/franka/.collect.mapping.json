@@ -1,0 +1,185 @@
+{
+    "version": "1.0",
+    "file_records": [
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/cables_connected.usd",
+            "source_hash": "878d9dea2f83ccb95f9589ceacd80f7e435c1c0f",
+            "target_url": "./SubUSDs/cables_connected.usd",
+            "target_hash": "3cb87b7a5edf0e93acc6634b3188fcd6dc76f478"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/logo_decals.usd",
+            "source_hash": "88c8107bf402cdf982bc4f3a1948a32e0389b1db",
+            "target_url": "./SubUSDs/logo_decals.usd",
+            "target_hash": "db9bea0ce8d4418a2a5a119af1f9c406124d6ab9"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_leftfinger_flex.usd",
+            "source_hash": "32b71f2b10aee27b0538fc8023e3d8568207fd1c",
+            "target_url": "./SubUSDs/panda_leftfinger_flex.usd",
+            "target_hash": "79f256763b5e842daeec7c87bb324359f5ba2569"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link0.usd",
+            "source_hash": "a9e628803cd0e3635335deb1a8eac6d822d3dd27",
+            "target_url": "./SubUSDs/panda_link0.usd",
+            "target_hash": "e78f104fda6bb06e46b90d7a9735b8b08401539e"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link1.usd",
+            "source_hash": "37f3fa204426dfe3548462105ef3be4aeecf636c",
+            "target_url": "./SubUSDs/panda_link1.usd",
+            "target_hash": "afb943315a56d70160edad9acc27e31510204f33"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link2.usd",
+            "source_hash": "a3afc86bfaff16d9eafb5ccd6bf77cc3448e37ce",
+            "target_url": "./SubUSDs/panda_link2.usd",
+            "target_hash": "8d1d43f9a8595d8640e49218db05ba524098a908"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link3.usd",
+            "source_hash": "b2f41dcba0162705cdb04ba9b3be60fbc9e268db",
+            "target_url": "./SubUSDs/panda_link3.usd",
+            "target_hash": "f753df3087d64f12a98f889586eb37490e50dee3"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link4.usd",
+            "source_hash": "2a6b0ae4624267af2f25a7adcc115ea7c063a2a5",
+            "target_url": "./SubUSDs/panda_link4.usd",
+            "target_hash": "c63f30ca4ac0f7ea5c6dfbfdb897d17243a6989c"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link5.usd",
+            "source_hash": "df74a9448e4039d01994eaae663e539b0cfc5130",
+            "target_url": "./SubUSDs/panda_link5.usd",
+            "target_hash": "6f294120a9c39b2a5358e0b5c60e6f1ecbcbf8d6"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link6.usd",
+            "source_hash": "a5b3ef16b67ea8468a6bac5d03e8aa98264bd357",
+            "target_url": "./SubUSDs/panda_link6.usd",
+            "target_hash": "abc27fc2aafec7e44ce765a48c7105b8da46a4b6"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_link7.usd",
+            "source_hash": "f6ddf062749f08a835a7f9e2b3b2fc9e9b94a7ba",
+            "target_url": "./SubUSDs/panda_link7.usd",
+            "target_hash": "dd38907f437b6a9364d7a2657015ef66c0aa9b53"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/panda_rightfinger_flex.usd",
+            "source_hash": "1382ed43bbd6e3ff4c2e10f9d07e47366aea31dd",
+            "target_url": "./SubUSDs/panda_rightfinger_flex.usd",
+            "target_hash": "e057f9eff02b376537c5d6a5cdd564e1160d5287"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/configuration/franka_Gripper_Robotiq_2F_85.usd",
+            "source_hash": "e2a5aff29230e7662a74b24992f208acfc68f8a3",
+            "target_url": "./SubUSDs/franka_Gripper_Robotiq_2F_85.usd",
+            "target_hash": "9222a260c05e08d5c97d8b43f14d3ff7ea8f165a"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/Robotiq_2F_85_edit.usd",
+            "source_hash": "eb77f0261573eb4794a3a21b6847dea8cad5288f",
+            "target_url": "./SubUSDs/Robotiq_2F_85_edit.usd",
+            "target_hash": "f2d566c4e06341c5027e6c4bebfa0cf60d75d7ad"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Albedo.png",
+            "source_hash": "7394caa05679688318c793db96a645f6c0803e60",
+            "target_url": "./SubUSDs/textures/Logo_Textures_Albedo.png",
+            "target_hash": "8d443a08606bfd874de0c852cc4fdb26e4783923"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Metallic.png",
+            "source_hash": "9ddc152ee255f4a71608ab4ff85e6dd40bce841c",
+            "target_url": "./SubUSDs/textures/Logo_Textures_Metallic.png",
+            "target_hash": "b371ca2155f18018b9937d0329088b1b498f3672"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_Opacity.png",
+            "source_hash": "a6b62f47ccaad571b6970d0cd271fea2d90ca0da",
+            "target_url": "./SubUSDs/textures/Logo_Textures_Opacity.png",
+            "target_hash": "e080f99c527b3600bdebc7f4760bca954ff67f9c"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/Logo_Textures_roughness.png",
+            "source_hash": "9e8389bc4888a5d7c652fd18730ac6131c826196",
+            "target_url": "./SubUSDs/textures/Logo_Textures_roughness.png",
+            "target_hash": "2b69e9b16e52e7623dd019bf4fca7462f5da3f7d"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/FrankaRobotics/FrankaPanda/DetailedProps/Materials/Textures/normal.png",
+            "source_hash": "933f5c9bc429a879ab4dd6a13589fb87b71fd6c0",
+            "target_url": "./SubUSDs/textures/normal.png",
+            "target_hash": "c3fcf697abb9c7a46962601df08d1b67e887476c"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/configuration/Robotiq_2F_85_robot.usd",
+            "source_hash": "36a3be1ddc053026124bce7034102a8754a7855f",
+            "target_url": "./SubUSDs/Robotiq_2F_85_robot.usd",
+            "target_hash": "7e1a2579a53df6bf7dae77a38910623a47b12779"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/payloads/Robotiq_2F_85_base.usda",
+            "source_hash": "61d38d98460769203a9b1fdeae2d5e0098b85a6a",
+            "target_url": "./SubUSDs/Robotiq_2F_85_base.usda",
+            "target_hash": "04880715b56228d6f408427f81bd1d6cf928301f"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/payloads/Robotiq_2F_85_phyisics_loop.usda",
+            "source_hash": "41da1e89400a63ba31903450834c95a6fc26170f",
+            "target_url": "./SubUSDs/Robotiq_2F_85_phyisics_loop.usda",
+            "target_hash": "acabe25d7b4c81caea9c4080c17f9a8fbfa509fb"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/payloads/Robotiq_2F_85_phyisics_mimic.usda",
+            "source_hash": "1e53eb9ffb4c7a1a58631f0f7a24f352c029d8ed",
+            "target_url": "./SubUSDs/Robotiq_2F_85_phyisics_mimic.usda",
+            "target_hash": "3f70bf69767fe029f61ccb40d7e3e2addf748058"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_Finger1step_JFT.usd",
+            "source_hash": "72e3362efe1676c071236d8e09bba47ce9fa37fa",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_Finger1step_JFT.usd",
+            "target_hash": "44f7b5b05c2870a7ce0454626c5f18788af69473"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_basestep_JFX.usd",
+            "source_hash": "acf84e8385042d5e39fe697175321cffb85f1528",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_basestep_JFX.usd",
+            "target_hash": "10e7432f4594f73583fb353db713f0c7fdf37352"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_finger2step_JFP.usd",
+            "source_hash": "7f59270b75a256dc215ba872d47218fb897b437a",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_finger2step_JFP.usd",
+            "target_hash": "759e971f56af86e0cd08c24a6d910a8ae561e756"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_finger3step_JFL.usd",
+            "source_hash": "5eab4a06a3844b481f3eaf082502ab2a1d05349e",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_finger3step_JFL.usd",
+            "target_hash": "2186ff4f5f1165f64d220e46bb904381abc46b55"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_finger4step_JFH.usd",
+            "source_hash": "63c825b58ab9e5861cdcff7ac8970c8bb66d2d89",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_finger4step_JFH.usd",
+            "target_hash": "8b315ac128afcf027b23db8918de581ef75cf609"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/parts/Defeatured_2F_85_PAD_OPEN_fingertipsstep_JFD.usd",
+            "source_hash": "988d3b756a6ec74002fa118f62cddd3ad239724b",
+            "target_url": "./SubUSDs/Defeatured_2F_85_PAD_OPEN_fingertipsstep_JFD.usd",
+            "target_hash": "e3e4423c5a2953889db5fb297eefd4a4281a30dd"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Robotiq/2F-85/materials/materials.usd",
+            "source_hash": "6f07fa5b62858a07362648e748085a8d2ecc1044",
+            "target_url": "./SubUSDs/materials.usd",
+            "target_hash": "13b7db64370de41e53536924e6dc01172ba4506e"
+        }
+    ]
+}

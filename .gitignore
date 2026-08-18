@@ -1,0 +1,28 @@
+# Python build and runtime by-products
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Isaac Sim and local runtime state
+_isaac_sim/
+log/
+q4_data/
+artifacts/
+
+# Local debug captures and generated experiment outputs outside vlm_panda/
+debug_*.jpg
+debug_*.png
+experiment_results.csv
+q1s2_traj_*.csv
+
+# MoveIt2 Semantic Contract source is versioned; generated evidence is archived separately.
+vlm_panda/results/
+vlm_panda/*.csv
+vlm_panda/debug_*.jpg
+vlm_panda/debug_*.png
+
+# Authorized local USD payloads; do not commit.
+assets/plate.usd
+assets/franka.usd
+assets/franka/**
+!assets/franka/.collect.mapping.json

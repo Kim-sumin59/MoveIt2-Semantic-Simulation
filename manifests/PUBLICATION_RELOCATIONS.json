@@ -1,0 +1,85 @@
+{
+  "changes": [
+    {
+      "file": "vlm_panda/tests/test_p1_p2_minimal.py",
+      "production_source_changed": false,
+      "public_sha256": "e5d97e3207a10c8fd9bfe44eaca0b073084c40d98b4c98f2da67dd5b032c7a2c",
+      "runtime_semantics_changed": false,
+      "scope": "test-only removal of unpublished legacy-package assertion"
+    },
+    {
+      "evaluated_effective_behavior_preserved": true,
+      "evidence": "evaluated agent logs report LUT loaded: 9450 pts",
+      "file": "vlm_panda/vla_agent.py",
+      "logger_schema_or_order_changed": false,
+      "original_sha256": "426ff24fca2cda03727b2a606506912a777a78e1e291c9871726eac87aaf17dd",
+      "public_sha256": "426ff24fca2cda03727b2a606506912a777a78e1e291c9871726eac87aaf17dd",
+      "scope": "load the bundled LUT relative to the module, independent of cwd"
+    },
+    {
+      "file": "vlm_panda/e2a_experiment_runner.py",
+      "logger_schema_or_order_changed": false,
+      "public_sha256": "462d939eba62749c5baa950335f9da81d47abbda3dc137a05e60f25c3ca69fb1",
+      "runtime_semantics_changed": false,
+      "scope": "external Isaac Lab launcher and portable sibling discovery"
+    },
+    {
+      "file": "vlm_panda/q4_runner.py",
+      "logger_schema_or_order_changed": false,
+      "public_sha256": "3709a8659ee38a07fee49a8fd2cad7878056189c6891eaffd4c1b308a240ba1d",
+      "runtime_semantics_changed": false,
+      "scope": "external Isaac Lab launcher and absolute public capture-script path"
+    },
+    {
+      "file": "vlm_panda/tests/test_q4_runner.py",
+      "production_source_changed": false,
+      "public_sha256": "83cb37c82ae59b4e919da0d9b300213d86a539696e9fccb9b4cb627d03d218b0",
+      "runtime_semantics_changed": false,
+      "scope": "test-only assertion for the relocated absolute capture-script path"
+    },
+    {
+      "file": "vlm_panda/e2a_experiment_runner.py",
+      "logger_schema_or_order_changed": false,
+      "public_sha256": "fe97ca67f20dd253ebf24f4c279b068cb4fc7a313d7dbdb50b20cd0d2913c8ee",
+      "runtime_semantics_changed": false,
+      "scope": "public mutable-results default under E2A_RESULTS_ROOT"
+    },
+    {
+      "file": "vlm_panda/q4_runner.py",
+      "logger_schema_or_order_changed": false,
+      "public_sha256": "0722052470c4065c36b999662403bc7d48430edefe2b131757fa5961bee766f4",
+      "runtime_semantics_changed": false,
+      "scope": "public mutable-output default under Q4_OUTPUT_ROOT"
+    },
+    {
+      "file": "vlm_panda/vlm_stereo_sim.py",
+      "logger_schema_or_order_changed": false,
+      "public_sha256": "231edabd4119d93b8ffd786dfab79ac2d295700412149bc321f591f8ed8720b8",
+      "runtime_semantics_changed": false,
+      "scope": "publication-only configuration-help path"
+    },
+    {
+      "file": ".gitignore",
+      "public_sha256": "07aef6dea4a1e3cab2fdcd16f07f16abba202bf8f0829342dcb7bb571c567c2a",
+      "runtime_semantics_changed": false,
+      "scope": "track the required bundled Franka LUT"
+    },
+    {
+      "file": "vlm_panda/tests/test_publication_layout.py",
+      "production_source_changed": false,
+      "public_sha256": "719e549fc307ef131db9aff92c48fb5e311ff679c989aaac64b82c7b9d064191",
+      "runtime_semantics_changed": false,
+      "scope": "test-only public LUT and mutable-output boundary assertions"
+    },
+    {
+      "file": "vlm_panda/e2a_experiment_runner.py",
+      "logger_schema_or_order_changed": false,
+      "original_sha256": "7e67b1e30d109105157d2684c64193245971059078286602be50469e141e1997",
+      "public_sha256": "eb15ec4000f3d8a368d4378bc3716397d0e2d6a982fb29d4fd82e5fb16c67e9a",
+      "robot_motion_or_planning_changed": false,
+      "scope": "omits unpublished human-readable plan snapshots; environment relocation remains"
+    }
+  ],
+  "publication_only": true,
+  "schema_version": 1
+}

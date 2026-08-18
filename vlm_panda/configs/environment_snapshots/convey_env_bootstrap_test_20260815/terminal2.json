@@ -1,0 +1,2835 @@
+{
+  "captured_at_utc": "2026-08-15T02:05:10.813463+00:00",
+  "commands": {
+    "bash": {
+      "command": [
+        "bash",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/bash",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "GNU bash, \ubc84\uc804 5.1.16(1)-release (x86_64-pc-linux-gnu)\nCopyright (C) 2020 Free Software Foundation, Inc.\n\ub77c\uc774\uc120\uc2a4 GPLv3+: GNU GPL \ubc84\uc804 3 \uc774\uc0c1 <http://gnu.org/license/gpl.html>\n\n\uc774 \ud504\ub85c\uadf8\ub7a8\uc740 \uc790\uc720 \uc18c\ud504\ud2b8\uc6e8\uc5b4\uc785\ub2c8\ub2e4. \uc790\uc720\ub86d\uac8c \ubc14\uafb8\uace0 \uc7ac\ubc30\ud3ec\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\ubc95\ub960\uc774 \ud5c8\uc6a9\ud558\ub294 \ubaa8\ub4e0 \ubc94\uc704\ub0b4\uc758 \ubcf4\uc99d\uc740 \uc5c6\uc2b5\ub2c8\ub2e4.",
+      "timed_out": false
+    },
+    "cmake": {
+      "command": [
+        "cmake",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/cmake",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "cmake version 3.22.1\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+      "timed_out": false
+    },
+    "colcon": {
+      "command": [
+        "colcon",
+        "version-check"
+      ],
+      "resolved_executable": "/usr/bin/colcon",
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/usr/bin/colcon\", line 33, in <module>\n    sys.exit(load_entry_point('colcon-core==0.20.1', 'console_scripts', 'colcon')())\n  File \"/usr/lib/python3/dist-packages/colcon_core/command.py\", line 130, in main\n    return _main(\n  File \"/usr/lib/python3/dist-packages/colcon_core/command.py\", line 219, in _main\n    create_log_path(args.verb_name)\n  File \"/usr/lib/python3/dist-packages/colcon_core/location.py\", line 181, in create_log_path\n    os.makedirs(str(path))\n  File \"/usr/lib/python3.10/os.py\", line 225, in makedirs\n    mkdir(name, mode)\nOSError: [Errno 30] Read-only file system: 'log/version-check_2026-08-15_02-05-10'\nError in sys.excepthook:\nTraceback (most recent call last):\n  File \"/usr/lib/python3/dist-packages/apport_python_hook.py\", line 153, in apport_excepthook\n    with os.fdopen(os.open(pr_filename,\nOSError: [Errno 30] Read-only file system: '/var/crash/_usr_bin_colcon.1000.crash'\n\nOriginal exception was:\nTraceback (most recent call last):\n  File \"/usr/bin/colcon\", line 33, in <module>\n    sys.exit(load_entry_point('colcon-core==0.20.1', 'console_scripts', 'colcon')())\n  File \"/usr/lib/python3/dist-packages/colcon_core/command.py\", line 130, in main\n    return _main(\n  File \"/usr/lib/python3/dist-packages/colcon_core/command.py\", line 219, in _main\n    create_log_path(args.verb_name)\n  File \"/usr/lib/python3/dist-packages/colcon_core/location.py\", line 181, in create_log_path\n    os.makedirs(str(path))\n  File \"/usr/lib/python3.10/os.py\", line 225, in makedirs\n    mkdir(name, mode)\nOSError: [Errno 30] Read-only file system: 'log/version-check_2026-08-15_02-05-10'",
+      "stdout": "",
+      "timed_out": false
+    },
+    "conda": {
+      "command": [
+        "conda",
+        "--version"
+      ],
+      "resolved_executable": null,
+      "returncode": null,
+      "stderr": "command not found",
+      "stdout": "",
+      "timed_out": false
+    },
+    "docker": {
+      "command": [
+        "docker",
+        "--version"
+      ],
+      "resolved_executable": "/usr/local/bin/docker",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Docker version 29.2.1, build a5c7197",
+      "timed_out": false
+    },
+    "g++": {
+      "command": [
+        "g++",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/g++",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+      "timed_out": false
+    },
+    "gcc": {
+      "command": [
+        "gcc",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/gcc",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+      "timed_out": false
+    },
+    "ld": {
+      "command": [
+        "ld",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/ld",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "GNU ld (GNU Binutils for Ubuntu) 2.38\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis program is free software; you may redistribute it under the terms of\nthe GNU General Public License version 3 or (at your option) a later version.\nThis program has absolutely no warranty.",
+      "timed_out": false
+    },
+    "ldd": {
+      "command": [
+        "ldd",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/ldd",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "ldd (Ubuntu GLIBC 2.35-0ubuntu3.14) 2.35\nCopyright (C) 2022 Free Software Foundation, Inc.\n\uc774 \ud504\ub85c\uadf8\ub7a8\uc740 \uc790\uc720 \uc18c\ud504\ud2b8\uc6e8\uc5b4\uc785\ub2c8\ub2e4. \ubcf5\uc0ac\uc870\uac74\uc740 \uc18c\uc2a4\ub97c \ucc38\uc870\ud558\uc2ed\uc2dc\uc624.  \uc0c1\ud488\uc131\n\uc774\ub098 \ud2b9\uc815 \ubaa9\uc801\uc5d0 \ub300\ud55c \uc801\ud569\uc131\uc744 \ube44\ub86f\ud558\uc5ec \uc5b4\ub5a0\ud55c \ubcf4\uc99d\ub3c4 \ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.\n\ub9cc\ub4e0 \uc0ac\ub78c: Roland McGrath \ubc0f Ulrich Drepper.",
+      "timed_out": false
+    },
+    "nvcc": {
+      "command": [
+        "nvcc",
+        "--version"
+      ],
+      "resolved_executable": "/usr/local/cuda-12.6/bin/nvcc",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Tue_Oct_29_23:50:19_PDT_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0",
+      "timed_out": false
+    },
+    "nvidia-smi": {
+      "command": [
+        "nvidia-smi",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/nvidia-smi",
+      "returncode": 9,
+      "stderr": "",
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+      "timed_out": false
+    },
+    "pkg-config": {
+      "command": [
+        "pkg-config",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/pkg-config",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "0.29.2",
+      "timed_out": false
+    },
+    "python": {
+      "command": [
+        "python",
+        "--version"
+      ],
+      "resolved_executable": null,
+      "returncode": null,
+      "stderr": "command not found",
+      "stdout": "",
+      "timed_out": false
+    },
+    "python3": {
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "resolved_executable": "/usr/bin/python3",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Python 3.10.12",
+      "timed_out": false
+    },
+    "ros2": {
+      "command": [
+        "ros2",
+        "--help"
+      ],
+      "resolved_executable": "/opt/ros/humble/bin/ros2",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "usage: ros2 [-h] [--use-python-default-buffering]\n            Call `ros2 <command> -h` for more detailed usage. ...\n\nros2 is an extensible command-line tool for ROS 2.\n\noptions:\n  -h, --help            show this help message and exit\n  --use-python-default-buffering\n                        Do not force line buffering in stdout and instead use\n                        the python default buffering, which might be affected\n                        by PYTHONUNBUFFERED/-u and depends on whatever stdout\n                        is interactive or not\n\nCommands:\n  action     Various action related sub-commands\n  bag        Various rosbag related sub-commands\n  component  Various component related sub-commands\n  control    Various control related sub-commands\n  daemon     Various daemon related sub-commands\n  doctor     Check ROS setup and other potential issues\n  interface  Show information about ROS interfaces\n  launch     Run a launch file\n  lifecycle  Various lifecycle related sub-commands\n  multicast  Various multicast related sub-commands\n  node       Various node related sub-commands\n  param      Various param related sub-commands\n  pkg        Various package related sub-commands\n  plugin     Various plugin related sub-commands\n  run        Run a package specific executable\n  security   Various security related sub-commands\n  service    Various service related sub-commands\n  topic      Various topic related sub-commands\n  wtf        Use `wtf` as alias to `doctor`\n\n  Call `ros2 <command> -h` for more detailed usage.",
+      "timed_out": false
+    }
+  },
+  "environment": {
+    "all_redacted": {
+      "AMENT_PREFIX_PATH": "/opt/ros/humble",
+      "CONDA_EXE": "${HOME}/anaconda3/bin/conda",
+      "CONDA_PYTHON_EXE": "${HOME}/anaconda3/bin/python",
+      "CONDA_SHLVL": "0",
+      "DISPLAY": ":0",
+      "LD_LIBRARY_PATH": "/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib",
+      "PATH": "/opt/ros/humble/bin:${HOME}/.local/bin:/usr/local/cuda-12.6/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin",
+      "PYTHONPATH": "/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages",
+      "QT_ACCESSIBILITY": "1",
+      "QT_IM_MODULE": "ibus",
+      "RMW_IMPLEMENTATION": "rmw_fastrtps_cpp",
+      "ROS_DISTRO": "humble",
+      "ROS_DOMAIN_ID": "229",
+      "ROS_LOCALHOST_ONLY": "0",
+      "ROS_PYTHON_VERSION": "3",
+      "ROS_VERSION": "2"
+    },
+    "important": {
+      "AMENT_PREFIX_PATH": "/opt/ros/humble",
+      "CONDA_EXE": "${HOME}/anaconda3/bin/conda",
+      "CONDA_PYTHON_EXE": "${HOME}/anaconda3/bin/python",
+      "CONDA_SHLVL": "0",
+      "DISPLAY": ":0",
+      "LD_LIBRARY_PATH": "/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib",
+      "PATH": "/opt/ros/humble/bin:${HOME}/.local/bin:/usr/local/cuda-12.6/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin",
+      "PYTHONPATH": "/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages",
+      "QT_ACCESSIBILITY": "1",
+      "QT_IM_MODULE": "ibus",
+      "RMW_IMPLEMENTATION": "rmw_fastrtps_cpp",
+      "ROS_DISTRO": "humble",
+      "ROS_DOMAIN_ID": "229",
+      "ROS_LOCALHOST_ONLY": "0",
+      "ROS_PYTHON_VERSION": "3",
+      "ROS_VERSION": "2"
+    },
+    "omitted": [
+      "full_process_environment"
+    ],
+    "publication_sanitized": true
+  },
+  "hardware": {
+    "cpu": {
+      "command": [
+        "lscpu",
+        "-J"
+      ],
+      "resolved_executable": "/usr/bin/lscpu",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\n   \"lscpu\": [\n      {\n         \"field\": \"Architecture:\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU op-mode(s):\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"48 bits physical, 48 bits virtual\"\n      },{\n         \"field\": \"Byte Order:\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU(s):\",\n         \"data\": \"24\"\n      },{\n         \"field\": \"On-line CPU(s) list:\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vendor ID:\",\n         \"data\": \"AuthenticAMD\"\n      },{\n         \"field\": \"Model name:\",\n         \"data\": \"AMD Ryzen 9 9900X 12-Core Processor\"\n      },{\n         \"field\": \"CPU family:\",\n         \"data\": \"26\"\n      },{\n         \"field\": \"Model:\",\n         \"data\": \"68\"\n      },{\n         \"field\": \"Thread(s) per core:\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"Core(s) per socket:\",\n         \"data\": \"12\"\n      },{\n         \"field\": \"Socket(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Stepping:\",\n         \"data\": \"0\"\n      },{\n         \"field\": \"Frequency boost:\",\n         \"data\": \"enabled\"\n      },{\n         \"field\": \"CPU max MHz:\",\n         \"data\": \"4400.0000\"\n      },{\n         \"field\": \"CPU min MHz:\",\n         \"data\": \"3000.0000\"\n      },{\n         \"field\": \"BogoMIPS:\",\n         \"data\": \"8783.98\"\n      },{\n         \"field\": \"Flags:\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d\"\n      },{\n         \"field\": \"Virtualization:\",\n         \"data\": \"AMD-V\"\n      },{\n         \"field\": \"L1d cache:\",\n         \"data\": \"576 KiB (12 instances)\"\n      },{\n         \"field\": \"L1i cache:\",\n         \"data\": \"384 KiB (12 instances)\"\n      },{\n         \"field\": \"L2 cache:\",\n         \"data\": \"12 MiB (12 instances)\"\n      },{\n         \"field\": \"L3 cache:\",\n         \"data\": \"64 MiB (2 instances)\"\n      },{\n         \"field\": \"NUMA node(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA node0 CPU(s):\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl and seccomp\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Not affected\"\n      }\n   ]\n}",
+      "timed_out": false
+    },
+    "gpu": {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,driver_version,memory.total,compute_cap",
+        "--format=csv,noheader"
+      ],
+      "resolved_executable": "/usr/bin/nvidia-smi",
+      "returncode": 9,
+      "stderr": "",
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+      "timed_out": false
+    },
+    "machine": "x86_64",
+    "memory": {
+      "command": [
+        "free",
+        "-b"
+      ],
+      "resolved_executable": "/usr/bin/free",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\ucd1d\uacc4         \uc0ac\uc6a9        \uc5ec\ubd84      \uacf5\uc720    \ubc84\ud37c/\uce90\uc2dc    \uac00\uc6a9\n\uba54\ubaa8\ub9ac:64859340800 20167766016 18957082624   164859904 25734492160 44709076992\n\uc2a4  \uc651: 8589930496  5384577024  3205353472",
+      "timed_out": false
+    },
+    "os_release": {
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "ID": "ubuntu",
+      "ID_LIKE": "debian",
+      "NAME": "Ubuntu",
+      "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "UBUNTU_CODENAME": "jammy",
+      "VERSION": "22.04.5 LTS (Jammy Jellyfish)",
+      "VERSION_CODENAME": "jammy",
+      "VERSION_ID": "22.04"
+    },
+    "platform": "Linux-5.15.0-171-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "uname": [
+      "Linux",
+      "csilab",
+      "5.15.0-171-generic",
+      "#181-Ubuntu SMP Fri Feb 6 22:44:50 UTC 2026",
+      "x86_64",
+      "x86_64"
+    ]
+  },
+  "identity": {
+    "container": {
+      "containerenv": false,
+      "detected": false,
+      "dockerenv": false
+    },
+    "cwd": "${CONVEY_ISAACLAB_ROOT}",
+    "shell": "/bin/bash"
+  },
+  "native_libraries": {
+    "ctypes_find_library": {
+      "cuda": "libcuda.so.1",
+      "cudart": "libcudart.so.12",
+      "fastcdr": "libfastcdr.so.1",
+      "fastrtps": "libfastrtps.so.2.6",
+      "gcc_s": "libgcc_s.so.1",
+      "nvJitLink": "libnvJitLink.so.12",
+      "rcl": "librcl.so",
+      "rmw_cyclonedds_cpp": null,
+      "rmw_fastrtps_cpp": "librmw_fastrtps_cpp.so",
+      "stdc++": "libstdc++.so.6"
+    },
+    "ldconfig": {
+      "command": [
+        "ldconfig",
+        "-p"
+      ],
+      "matching_lines": [],
+      "resolved_executable": "/usr/sbin/ldconfig",
+      "returncode": 0,
+      "stderr": "",
+      "timed_out": false
+    }
+  },
+  "path_analysis": {
+    "all_unique_paths": [
+      "/bin",
+      "${HOME}/.local/bin",
+      "/opt/ros/humble",
+      "/opt/ros/humble/bin",
+      "/opt/ros/humble/lib",
+      "/opt/ros/humble/lib/python3.10/site-packages",
+      "/opt/ros/humble/lib/x86_64-linux-gnu",
+      "/opt/ros/humble/local/lib/python3.10/dist-packages",
+      "/opt/ros/humble/opt/rviz_ogre_vendor/lib",
+      "/sbin",
+      "/snap/bin",
+      "/usr/bin",
+      "/usr/games",
+      "/usr/local/bin",
+      "/usr/local/cuda-12.6/bin",
+      "/usr/local/games",
+      "/usr/local/sbin",
+      "/usr/sbin"
+    ],
+    "conda_prefixes": [],
+    "contains_container_overlay": false,
+    "contains_humble": true,
+    "contains_isaac_python": false,
+    "contains_rolling": false
+  },
+  "publication_sanitization": {
+    "full_process_environment_removed": true,
+    "identity_fields_removed_count": 5,
+    "path_placeholders": [
+      "${CONVEY_ISAACLAB_ROOT}",
+      "${CONVEY_MOVEIT_ROOT}",
+      "${HOME}"
+    ],
+    "schema": "convey-public-environment-snapshot-v1"
+  },
+  "python": {
+    "base_prefix": "/usr",
+    "conda_list": {
+      "skipped": "no active conda environment"
+    },
+    "exec_prefix": "/usr",
+    "executable": "/usr/bin/python3",
+    "import_smoke": {
+      "control_msgs": {
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import importlib; m=importlib.import_module('control_msgs'); print(getattr(m, '__file__', '<namespace>'))"
+        ],
+        "resolved_executable": "/usr/bin/python3",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble/local/lib/python3.10/dist-packages/control_msgs/__init__.py",
+        "timed_out": false
+      },
+      "rclpy": {
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import importlib; m=importlib.import_module('rclpy'); print(getattr(m, '__file__', '<namespace>'))"
+        ],
+        "resolved_executable": "/usr/bin/python3",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py",
+        "timed_out": false
+      },
+      "sensor_msgs": {
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import importlib; m=importlib.import_module('sensor_msgs'); print(getattr(m, '__file__', '<namespace>'))"
+        ],
+        "resolved_executable": "/usr/bin/python3",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble/local/lib/python3.10/dist-packages/sensor_msgs/__init__.py",
+        "timed_out": false
+      },
+      "std_srvs": {
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import importlib; m=importlib.import_module('std_srvs'); print(getattr(m, '__file__', '<namespace>'))"
+        ],
+        "resolved_executable": "/usr/bin/python3",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble/local/lib/python3.10/dist-packages/std_srvs/__init__.py",
+        "timed_out": false
+      },
+      "trajectory_msgs": {
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import importlib; m=importlib.import_module('trajectory_msgs'); print(getattr(m, '__file__', '<namespace>'))"
+        ],
+        "resolved_executable": "/usr/bin/python3",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble/local/lib/python3.10/dist-packages/trajectory_msgs/__init__.py",
+        "timed_out": false
+      }
+    },
+    "isaac_native_import_smoke": "not_applicable",
+    "modules": {
+      "PIL": {
+        "found": true,
+        "locations": [
+          "/usr/lib/python3/dist-packages/PIL"
+        ],
+        "module": "PIL",
+        "origin": "/usr/lib/python3/dist-packages/PIL/__init__.py",
+        "version": "9.0.1"
+      },
+      "ament_index_python": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/lib/python3.10/site-packages/ament_index_python"
+        ],
+        "module": "ament_index_python",
+        "origin": "/opt/ros/humble/lib/python3.10/site-packages/ament_index_python/__init__.py",
+        "version": "1.4.0"
+      },
+      "carb": {
+        "found": false,
+        "locations": [],
+        "module": "carb",
+        "origin": null,
+        "version": null
+      },
+      "control_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/control_msgs"
+        ],
+        "module": "control_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/control_msgs/__init__.py",
+        "version": "4.8.0"
+      },
+      "cv2": {
+        "found": true,
+        "locations": [],
+        "module": "cv2",
+        "origin": "/usr/lib/python3/dist-packages/cv2.cpython-310-x86_64-linux-gnu.so",
+        "version": null
+      },
+      "cv_bridge": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/cv_bridge"
+        ],
+        "module": "cv_bridge",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/cv_bridge/__init__.py",
+        "version": "3.2.1"
+      },
+      "geometry_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/geometry_msgs"
+        ],
+        "module": "geometry_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/geometry_msgs/__init__.py",
+        "version": "4.9.0"
+      },
+      "huggingface_hub": {
+        "found": false,
+        "locations": [],
+        "module": "huggingface_hub",
+        "origin": null,
+        "version": null
+      },
+      "isaaclab": {
+        "found": false,
+        "locations": [],
+        "module": "isaaclab",
+        "origin": null,
+        "version": null
+      },
+      "isaacsim": {
+        "found": false,
+        "locations": [],
+        "module": "isaacsim",
+        "origin": null,
+        "version": null
+      },
+      "launch": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/lib/python3.10/site-packages/launch"
+        ],
+        "module": "launch",
+        "origin": "/opt/ros/humble/lib/python3.10/site-packages/launch/__init__.py",
+        "version": "1.0.13"
+      },
+      "launch_ros": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/lib/python3.10/site-packages/launch_ros"
+        ],
+        "module": "launch_ros",
+        "origin": "/opt/ros/humble/lib/python3.10/site-packages/launch_ros/__init__.py",
+        "version": "0.19.13"
+      },
+      "moveit_configs_utils": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/lib/python3.10/site-packages/moveit_configs_utils"
+        ],
+        "module": "moveit_configs_utils",
+        "origin": "/opt/ros/humble/lib/python3.10/site-packages/moveit_configs_utils/__init__.py",
+        "version": "2.5.9"
+      },
+      "moveit_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/moveit_msgs"
+        ],
+        "module": "moveit_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/moveit_msgs/__init__.py",
+        "version": "2.2.1"
+      },
+      "numpy": {
+        "found": true,
+        "locations": [
+          "/usr/lib/python3/dist-packages/numpy"
+        ],
+        "module": "numpy",
+        "origin": "/usr/lib/python3/dist-packages/numpy/__init__.py",
+        "version": "1.21.5"
+      },
+      "omni": {
+        "found": false,
+        "locations": [],
+        "module": "omni",
+        "origin": null,
+        "version": null
+      },
+      "open3d": {
+        "found": true,
+        "locations": [
+          "${HOME}/.local/lib/python3.10/site-packages/open3d"
+        ],
+        "module": "open3d",
+        "origin": "${HOME}/.local/lib/python3.10/site-packages/open3d/__init__.py",
+        "version": "0.19.0"
+      },
+      "rclpy": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy"
+        ],
+        "module": "rclpy",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py",
+        "version": "3.3.19"
+      },
+      "scipy": {
+        "found": true,
+        "locations": [
+          "/usr/lib/python3/dist-packages/scipy"
+        ],
+        "module": "scipy",
+        "origin": "/usr/lib/python3/dist-packages/scipy/__init__.py",
+        "version": "1.8.0"
+      },
+      "sensor_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/sensor_msgs"
+        ],
+        "module": "sensor_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/sensor_msgs/__init__.py",
+        "version": "4.9.0"
+      },
+      "sklearn": {
+        "found": true,
+        "locations": [
+          "${HOME}/.local/lib/python3.10/site-packages/sklearn"
+        ],
+        "module": "sklearn",
+        "origin": "${HOME}/.local/lib/python3.10/site-packages/sklearn/__init__.py",
+        "version": "1.7.2"
+      },
+      "std_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/std_msgs"
+        ],
+        "module": "std_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/std_msgs/__init__.py",
+        "version": "4.9.0"
+      },
+      "std_srvs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/std_srvs"
+        ],
+        "module": "std_srvs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/std_srvs/__init__.py",
+        "version": "4.9.0"
+      },
+      "tf2_ros": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros"
+        ],
+        "module": "tf2_ros",
+        "origin": "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/__init__.py",
+        "version": null
+      },
+      "torch": {
+        "found": false,
+        "locations": [],
+        "module": "torch",
+        "origin": null,
+        "version": null
+      },
+      "torchvision": {
+        "found": false,
+        "locations": [],
+        "module": "torchvision",
+        "origin": null,
+        "version": null
+      },
+      "trajectory_msgs": {
+        "found": true,
+        "locations": [
+          "/opt/ros/humble/local/lib/python3.10/dist-packages/trajectory_msgs"
+        ],
+        "module": "trajectory_msgs",
+        "origin": "/opt/ros/humble/local/lib/python3.10/dist-packages/trajectory_msgs/__init__.py",
+        "version": "4.9.0"
+      },
+      "transformers": {
+        "found": false,
+        "locations": [],
+        "module": "transformers",
+        "origin": null,
+        "version": null
+      },
+      "yaml": {
+        "found": true,
+        "locations": [
+          "/usr/lib/python3/dist-packages/yaml"
+        ],
+        "module": "yaml",
+        "origin": "/usr/lib/python3/dist-packages/yaml/__init__.py",
+        "version": "5.4.1"
+      }
+    },
+    "path": [
+      "${CONVEY_MOVEIT_ROOT}/tools",
+      "/opt/ros/humble/lib/python3.10/site-packages",
+      "/opt/ros/humble/local/lib/python3.10/dist-packages",
+      "/usr/lib/python310.zip",
+      "/usr/lib/python3.10",
+      "/usr/lib/python3.10/lib-dynload",
+      "${HOME}/.local/lib/python3.10/site-packages",
+      "${HOME}/.local/lib/python3.10/site-packages/cmeel.prefix/lib/python3.10/site-packages",
+      "/usr/local/lib/python3.10/dist-packages",
+      "/usr/lib/python3/dist-packages"
+    ],
+    "pip_list": {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "packages": [
+        {
+          "name": "ackermann-msgs",
+          "version": "2.0.2"
+        },
+        {
+          "name": "action-msgs",
+          "version": "1.2.2"
+        },
+        {
+          "name": "action-tutorials-interfaces",
+          "version": "0.20.7"
+        },
+        {
+          "name": "action-tutorials-py",
+          "version": "0.20.7"
+        },
+        {
+          "name": "actionlib-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "addict",
+          "version": "2.4.0"
+        },
+        {
+          "name": "ament-cmake-test",
+          "version": "1.3.12"
+        },
+        {
+          "name": "ament-copyright",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-cppcheck",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-cpplint",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-flake8",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-index-python",
+          "version": "1.4.0"
+        },
+        {
+          "name": "ament-lint",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-lint-cmake",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-package",
+          "version": "0.14.1"
+        },
+        {
+          "name": "ament-pep257",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-uncrustify",
+          "version": "0.12.14"
+        },
+        {
+          "name": "ament-xmllint",
+          "version": "0.12.14"
+        },
+        {
+          "name": "angles",
+          "version": "1.15.0"
+        },
+        {
+          "name": "appdirs",
+          "version": "1.4.4"
+        },
+        {
+          "name": "apturl",
+          "version": "0.5.2"
+        },
+        {
+          "name": "argcomplete",
+          "version": "1.8.1"
+        },
+        {
+          "name": "asttokens",
+          "version": "3.0.1"
+        },
+        {
+          "name": "attrs",
+          "version": "21.2.0"
+        },
+        {
+          "name": "Automat",
+          "version": "20.2.0"
+        },
+        {
+          "name": "Babel",
+          "version": "2.8.0"
+        },
+        {
+          "name": "bcrypt",
+          "version": "3.2.0"
+        },
+        {
+          "name": "beautifulsoup4",
+          "version": "4.10.0"
+        },
+        {
+          "name": "beniget",
+          "version": "0.4.1"
+        },
+        {
+          "name": "blinker",
+          "version": "1.9.0"
+        },
+        {
+          "name": "bloom",
+          "version": "0.13.0"
+        },
+        {
+          "name": "breezy",
+          "version": "3.2.1"
+        },
+        {
+          "name": "Brlapi",
+          "version": "0.8.3"
+        },
+        {
+          "name": "Brotli",
+          "version": "1.0.9"
+        },
+        {
+          "name": "builtin-interfaces",
+          "version": "1.2.2"
+        },
+        {
+          "name": "catkin-pkg",
+          "version": "1.1.0"
+        },
+        {
+          "name": "catkin-pkg-modules",
+          "version": "1.1.0"
+        },
+        {
+          "name": "certifi",
+          "version": "2020.6.20"
+        },
+        {
+          "name": "chardet",
+          "version": "4.0.0"
+        },
+        {
+          "name": "click",
+          "version": "8.0.3"
+        },
+        {
+          "name": "cloud-init",
+          "version": "25.2"
+        },
+        {
+          "name": "cmeel",
+          "version": "0.59.0"
+        },
+        {
+          "name": "colcon-argcomplete",
+          "version": "0.3.3"
+        },
+        {
+          "name": "colcon-bash",
+          "version": "0.5.0"
+        },
+        {
+          "name": "colcon-cd",
+          "version": "0.2.1"
+        },
+        {
+          "name": "colcon-cmake",
+          "version": "0.2.29"
+        },
+        {
+          "name": "colcon-common-extensions",
+          "version": "0.3.0"
+        },
+        {
+          "name": "colcon-core",
+          "version": "0.20.1"
+        },
+        {
+          "name": "colcon-defaults",
+          "version": "0.2.9"
+        },
+        {
+          "name": "colcon-devtools",
+          "version": "0.3.0"
+        },
+        {
+          "name": "colcon-installed-package-information",
+          "version": "0.2.1"
+        },
+        {
+          "name": "colcon-library-path",
+          "version": "0.2.1"
+        },
+        {
+          "name": "colcon-metadata",
+          "version": "0.2.5"
+        },
+        {
+          "name": "colcon-mixin",
+          "version": "0.2.3"
+        },
+        {
+          "name": "colcon-notification",
+          "version": "0.3.0"
+        },
+        {
+          "name": "colcon-output",
+          "version": "0.2.13"
+        },
+        {
+          "name": "colcon-override-check",
+          "version": "0.0.1"
+        },
+        {
+          "name": "colcon-package-information",
+          "version": "0.4.0"
+        },
+        {
+          "name": "colcon-package-selection",
+          "version": "0.2.10"
+        },
+        {
+          "name": "colcon-parallel-executor",
+          "version": "0.3.0"
+        },
+        {
+          "name": "colcon-pkg-config",
+          "version": "0.1.0"
+        },
+        {
+          "name": "colcon-powershell",
+          "version": "0.4.0"
+        },
+        {
+          "name": "colcon-python-setup-py",
+          "version": "0.2.9"
+        },
+        {
+          "name": "colcon-recursive-crawl",
+          "version": "0.2.3"
+        },
+        {
+          "name": "colcon-ros",
+          "version": "0.5.0"
+        },
+        {
+          "name": "colcon-test-result",
+          "version": "0.3.8"
+        },
+        {
+          "name": "colcon-zsh",
+          "version": "0.5.0"
+        },
+        {
+          "name": "colorama",
+          "version": "0.4.4"
+        },
+        {
+          "name": "comm",
+          "version": "0.2.3"
+        },
+        {
+          "name": "command-not-found",
+          "version": "0.3"
+        },
+        {
+          "name": "composition-interfaces",
+          "version": "1.2.2"
+        },
+        {
+          "name": "ConfigArgParse",
+          "version": "1.7.5"
+        },
+        {
+          "name": "configobj",
+          "version": "5.0.6"
+        },
+        {
+          "name": "constantly",
+          "version": "15.1.0"
+        },
+        {
+          "name": "control-msgs",
+          "version": "4.8.0"
+        },
+        {
+          "name": "controller-manager",
+          "version": "2.53.0"
+        },
+        {
+          "name": "controller-manager-msgs",
+          "version": "2.53.0"
+        },
+        {
+          "name": "cov-core",
+          "version": "1.15.0"
+        },
+        {
+          "name": "coverage",
+          "version": "6.2"
+        },
+        {
+          "name": "cryptography",
+          "version": "3.4.8"
+        },
+        {
+          "name": "cupshelpers",
+          "version": "1.0"
+        },
+        {
+          "name": "cv-bridge",
+          "version": "3.2.1"
+        },
+        {
+          "name": "cycler",
+          "version": "0.11.0"
+        },
+        {
+          "name": "dash",
+          "version": "4.1.0"
+        },
+        {
+          "name": "dbus-python",
+          "version": "1.2.18"
+        },
+        {
+          "name": "decorator",
+          "version": "4.4.2"
+        },
+        {
+          "name": "defer",
+          "version": "1.0.6"
+        },
+        {
+          "name": "demo-nodes-py",
+          "version": "0.20.7"
+        },
+        {
+          "name": "Deprecated",
+          "version": "1.2.13"
+        },
+        {
+          "name": "diagnostic-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "distlib",
+          "version": "0.3.4"
+        },
+        {
+          "name": "distro",
+          "version": "1.7.0"
+        },
+        {
+          "name": "distro-info",
+          "version": "1.1+ubuntu0.2"
+        },
+        {
+          "name": "docutils",
+          "version": "0.17.1"
+        },
+        {
+          "name": "domain-coordinator",
+          "version": "0.10.0"
+        },
+        {
+          "name": "dulwich",
+          "version": "0.20.31"
+        },
+        {
+          "name": "duplicity",
+          "version": "0.8.21"
+        },
+        {
+          "name": "empy",
+          "version": "3.3.4"
+        },
+        {
+          "name": "example-interfaces",
+          "version": "0.9.3"
+        },
+        {
+          "name": "example-robot-data",
+          "version": "4.4.0"
+        },
+        {
+          "name": "examples-rclpy-executors",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-action-client",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-action-server",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-client",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-publisher",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-service",
+          "version": "0.15.5"
+        },
+        {
+          "name": "examples-rclpy-minimal-subscriber",
+          "version": "0.15.5"
+        },
+        {
+          "name": "executing",
+          "version": "2.2.1"
+        },
+        {
+          "name": "fastbencode",
+          "version": "0.0.5"
+        },
+        {
+          "name": "fasteners",
+          "version": "0.14.1"
+        },
+        {
+          "name": "fastimport",
+          "version": "0.9.14"
+        },
+        {
+          "name": "fastjsonschema",
+          "version": "2.21.2"
+        },
+        {
+          "name": "flake8",
+          "version": "4.0.1"
+        },
+        {
+          "name": "flake8-builtins",
+          "version": "1.5.3"
+        },
+        {
+          "name": "flake8-comprehensions",
+          "version": "3.8.0"
+        },
+        {
+          "name": "flake8-docstrings",
+          "version": "1.6.0"
+        },
+        {
+          "name": "flake8-import-order",
+          "version": "0.18.1"
+        },
+        {
+          "name": "flake8-quotes",
+          "version": "3.3.1"
+        },
+        {
+          "name": "Flask",
+          "version": "3.1.3"
+        },
+        {
+          "name": "fonttools",
+          "version": "4.29.1"
+        },
+        {
+          "name": "fs",
+          "version": "2.4.12"
+        },
+        {
+          "name": "future",
+          "version": "0.18.2"
+        },
+        {
+          "name": "gast",
+          "version": "0.5.2"
+        },
+        {
+          "name": "gazebo-msgs",
+          "version": "3.9.0"
+        },
+        {
+          "name": "generate-parameter-library-py",
+          "version": "0.6.0"
+        },
+        {
+          "name": "geometry-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "gpg",
+          "version": "1.16.0"
+        },
+        {
+          "name": "graph-msgs",
+          "version": "0.2.0"
+        },
+        {
+          "name": "html5lib",
+          "version": "1.1"
+        },
+        {
+          "name": "httplib2",
+          "version": "0.20.2"
+        },
+        {
+          "name": "hyperlink",
+          "version": "21.0.0"
+        },
+        {
+          "name": "idna",
+          "version": "3.3"
+        },
+        {
+          "name": "image-geometry",
+          "version": "3.2.1"
+        },
+        {
+          "name": "importlib-metadata",
+          "version": "4.6.4"
+        },
+        {
+          "name": "incremental",
+          "version": "21.3.0"
+        },
+        {
+          "name": "iniconfig",
+          "version": "1.1.1"
+        },
+        {
+          "name": "interactive-markers",
+          "version": "2.3.2"
+        },
+        {
+          "name": "ipython",
+          "version": "8.39.0"
+        },
+        {
+          "name": "itsdangerous",
+          "version": "2.2.0"
+        },
+        {
+          "name": "jedi",
+          "version": "0.19.2"
+        },
+        {
+          "name": "jeepney",
+          "version": "0.7.1"
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.0.3"
+        },
+        {
+          "name": "joblib",
+          "version": "1.5.3"
+        },
+        {
+          "name": "joint-state-publisher",
+          "version": "2.4.0"
+        },
+        {
+          "name": "joint-state-publisher-gui",
+          "version": "2.4.0"
+        },
+        {
+          "name": "jrl-cmakemodules",
+          "version": "1.1.0"
+        },
+        {
+          "name": "jsonpatch",
+          "version": "1.32"
+        },
+        {
+          "name": "jsonpointer",
+          "version": "2.0"
+        },
+        {
+          "name": "jsonschema",
+          "version": "3.2.0"
+        },
+        {
+          "name": "jupyter_core",
+          "version": "5.9.1"
+        },
+        {
+          "name": "jupyterlab_widgets",
+          "version": "3.0.16"
+        },
+        {
+          "name": "keyring",
+          "version": "23.5.0"
+        },
+        {
+          "name": "kiwisolver",
+          "version": "1.3.2"
+        },
+        {
+          "name": "language-selector",
+          "version": "0.1"
+        },
+        {
+          "name": "lark",
+          "version": "1.1.1"
+        },
+        {
+          "name": "laser-geometry",
+          "version": "2.4.1"
+        },
+        {
+          "name": "launch",
+          "version": "1.0.13"
+        },
+        {
+          "name": "launch-param-builder",
+          "version": "0.1.1"
+        },
+        {
+          "name": "launch-ros",
+          "version": "0.19.13"
+        },
+        {
+          "name": "launch-testing",
+          "version": "1.0.13"
+        },
+        {
+          "name": "launch-testing-ros",
+          "version": "0.19.13"
+        },
+        {
+          "name": "launch-xml",
+          "version": "1.0.13"
+        },
+        {
+          "name": "launch-yaml",
+          "version": "1.0.13"
+        },
+        {
+          "name": "launchpadlib",
+          "version": "1.10.16"
+        },
+        {
+          "name": "lazr.restfulclient",
+          "version": "0.14.4"
+        },
+        {
+          "name": "lazr.uri",
+          "version": "1.0.6"
+        },
+        {
+          "name": "lifecycle-msgs",
+          "version": "1.2.2"
+        },
+        {
+          "name": "lockfile",
+          "version": "0.12.2"
+        },
+        {
+          "name": "logging-demo",
+          "version": "0.20.7"
+        },
+        {
+          "name": "louis",
+          "version": "3.20.0"
+        },
+        {
+          "name": "lxml",
+          "version": "4.8.0"
+        },
+        {
+          "name": "lz4",
+          "version": "3.1.3+dfsg"
+        },
+        {
+          "name": "macaroonbakery",
+          "version": "1.3.1"
+        },
+        {
+          "name": "Mako",
+          "version": "1.1.3"
+        },
+        {
+          "name": "map-msgs",
+          "version": "2.1.0"
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "2.0.1"
+        },
+        {
+          "name": "matplotlib",
+          "version": "3.5.1"
+        },
+        {
+          "name": "matplotlib-inline",
+          "version": "0.2.1"
+        },
+        {
+          "name": "mccabe",
+          "version": "0.6.1"
+        },
+        {
+          "name": "mercurial",
+          "version": "6.1.1"
+        },
+        {
+          "name": "message-filters",
+          "version": "4.3.11"
+        },
+        {
+          "name": "monotonic",
+          "version": "1.6"
+        },
+        {
+          "name": "more-itertools",
+          "version": "8.10.0"
+        },
+        {
+          "name": "moveit-configs-utils",
+          "version": "2.5.9"
+        },
+        {
+          "name": "moveit-msgs",
+          "version": "2.2.1"
+        },
+        {
+          "name": "mpi4py",
+          "version": "3.1.3"
+        },
+        {
+          "name": "mpmath",
+          "version": "0.0.0"
+        },
+        {
+          "name": "narwhals",
+          "version": "2.19.0"
+        },
+        {
+          "name": "nav-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "nbformat",
+          "version": "5.10.4"
+        },
+        {
+          "name": "nest-asyncio",
+          "version": "1.6.0"
+        },
+        {
+          "name": "netifaces",
+          "version": "0.11.0"
+        },
+        {
+          "name": "nose2",
+          "version": "0.9.2"
+        },
+        {
+          "name": "notify2",
+          "version": "0.3"
+        },
+        {
+          "name": "numpy",
+          "version": "1.21.5"
+        },
+        {
+          "name": "oauthlib",
+          "version": "3.2.0"
+        },
+        {
+          "name": "object-recognition-msgs",
+          "version": "2.0.0"
+        },
+        {
+          "name": "octomap-msgs",
+          "version": "2.0.1"
+        },
+        {
+          "name": "olefile",
+          "version": "0.46"
+        },
+        {
+          "name": "open3d",
+          "version": "0.19.0"
+        },
+        {
+          "name": "osrf-pycommon",
+          "version": "2.1.6"
+        },
+        {
+          "name": "packaging",
+          "version": "21.3"
+        },
+        {
+          "name": "pandas",
+          "version": "2.3.3"
+        },
+        {
+          "name": "paramiko",
+          "version": "2.9.3"
+        },
+        {
+          "name": "parso",
+          "version": "0.8.6"
+        },
+        {
+          "name": "patiencediff",
+          "version": "0.2.1"
+        },
+        {
+          "name": "pcl-msgs",
+          "version": "1.0.0"
+        },
+        {
+          "name": "pendulum-msgs",
+          "version": "0.20.7"
+        },
+        {
+          "name": "pexpect",
+          "version": "4.8.0"
+        },
+        {
+          "name": "Pillow",
+          "version": "9.0.1"
+        },
+        {
+          "name": "pinocchio",
+          "version": "0.4.3"
+        },
+        {
+          "name": "pip",
+          "version": "22.0.2"
+        },
+        {
+          "name": "platformdirs",
+          "version": "4.9.6"
+        },
+        {
+          "name": "plotly",
+          "version": "6.7.0"
+        },
+        {
+          "name": "pluggy",
+          "version": "0.13.0"
+        },
+        {
+          "name": "ply",
+          "version": "3.11"
+        },
+        {
+          "name": "prompt_toolkit",
+          "version": "3.0.52"
+        },
+        {
+          "name": "protobuf",
+          "version": "3.12.4"
+        },
+        {
+          "name": "psutil",
+          "version": "5.9.0"
+        },
+        {
+          "name": "ptyprocess",
+          "version": "0.7.0"
+        },
+        {
+          "name": "pure_eval",
+          "version": "0.2.3"
+        },
+        {
+          "name": "py",
+          "version": "1.10.0"
+        },
+        {
+          "name": "pyasn1",
+          "version": "0.4.8"
+        },
+        {
+          "name": "pyasn1-modules",
+          "version": "0.2.1"
+        },
+        {
+          "name": "pycairo",
+          "version": "1.20.1"
+        },
+        {
+          "name": "pycodestyle",
+          "version": "2.8.0"
+        },
+        {
+          "name": "pycups",
+          "version": "2.0.1"
+        },
+        {
+          "name": "pydocstyle",
+          "version": "6.1.1"
+        },
+        {
+          "name": "pydot",
+          "version": "1.4.2"
+        },
+        {
+          "name": "pyflakes",
+          "version": "2.4.0"
+        },
+        {
+          "name": "PyGithub",
+          "version": "1.55"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.11.2"
+        },
+        {
+          "name": "PyGObject",
+          "version": "3.42.1"
+        },
+        {
+          "name": "pygraphviz",
+          "version": "1.7"
+        },
+        {
+          "name": "PyHamcrest",
+          "version": "2.0.2"
+        },
+        {
+          "name": "PyJWT",
+          "version": "2.3.0"
+        },
+        {
+          "name": "pymacaroons",
+          "version": "0.13.0"
+        },
+        {
+          "name": "PyNaCl",
+          "version": "1.5.0"
+        },
+        {
+          "name": "pyOpenSSL",
+          "version": "21.0.0"
+        },
+        {
+          "name": "pyparsing",
+          "version": "2.4.7"
+        },
+        {
+          "name": "PyQt5",
+          "version": "5.15.6"
+        },
+        {
+          "name": "PyQt5-sip",
+          "version": "12.9.1"
+        },
+        {
+          "name": "pyquaternion",
+          "version": "0.9.9"
+        },
+        {
+          "name": "pyrealsense2",
+          "version": "2.58.3.10794"
+        },
+        {
+          "name": "pyRFC3339",
+          "version": "1.1"
+        },
+        {
+          "name": "pyrsistent",
+          "version": "0.18.1"
+        },
+        {
+          "name": "pyserial",
+          "version": "3.5"
+        },
+        {
+          "name": "pytest",
+          "version": "6.2.5"
+        },
+        {
+          "name": "pytest-cov",
+          "version": "3.0.0"
+        },
+        {
+          "name": "python-apt",
+          "version": "2.4.0+ubuntu4.1"
+        },
+        {
+          "name": "python-dateutil",
+          "version": "2.9.0.post0"
+        },
+        {
+          "name": "python-debian",
+          "version": "0.1.43+ubuntu1.1"
+        },
+        {
+          "name": "python-gitlab",
+          "version": "2.10.1"
+        },
+        {
+          "name": "python-magic",
+          "version": "0.4.24"
+        },
+        {
+          "name": "python-qt-binding",
+          "version": "1.1.3"
+        },
+        {
+          "name": "pythran",
+          "version": "0.10.0"
+        },
+        {
+          "name": "pytz",
+          "version": "2022.1"
+        },
+        {
+          "name": "pyxdg",
+          "version": "0.27"
+        },
+        {
+          "name": "PyYAML",
+          "version": "5.4.1"
+        },
+        {
+          "name": "qt-dotgraph",
+          "version": "2.2.4"
+        },
+        {
+          "name": "qt-gui",
+          "version": "2.2.4"
+        },
+        {
+          "name": "qt-gui-cpp",
+          "version": "2.2.4"
+        },
+        {
+          "name": "qt-gui-py-common",
+          "version": "2.2.4"
+        },
+        {
+          "name": "quality-of-service-demo-py",
+          "version": "0.20.7"
+        },
+        {
+          "name": "rcl-interfaces",
+          "version": "1.2.2"
+        },
+        {
+          "name": "rclpy",
+          "version": "3.3.19"
+        },
+        {
+          "name": "rcutils",
+          "version": "5.1.8"
+        },
+        {
+          "name": "reportlab",
+          "version": "3.6.8"
+        },
+        {
+          "name": "requests",
+          "version": "2.25.1"
+        },
+        {
+          "name": "requests-toolbelt",
+          "version": "0.9.1"
+        },
+        {
+          "name": "resource-retriever",
+          "version": "3.1.3"
+        },
+        {
+          "name": "retrying",
+          "version": "1.4.2"
+        },
+        {
+          "name": "rmw-dds-common",
+          "version": "1.6.0"
+        },
+        {
+          "name": "roman",
+          "version": "3.3"
+        },
+        {
+          "name": "ros2action",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2bag",
+          "version": "0.15.15"
+        },
+        {
+          "name": "ros2cli",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2component",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2controlcli",
+          "version": "2.53.0"
+        },
+        {
+          "name": "ros2doctor",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2interface",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2launch",
+          "version": "0.19.13"
+        },
+        {
+          "name": "ros2lifecycle",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2multicast",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2node",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2param",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2pkg",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2plugin",
+          "version": "5.1.3"
+        },
+        {
+          "name": "ros2run",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2service",
+          "version": "0.18.15"
+        },
+        {
+          "name": "ros2topic",
+          "version": "0.18.15"
+        },
+        {
+          "name": "rosbag2-interfaces",
+          "version": "0.15.15"
+        },
+        {
+          "name": "rosbag2-py",
+          "version": "0.15.15"
+        },
+        {
+          "name": "rosdep",
+          "version": "0.26.0"
+        },
+        {
+          "name": "rosdep-modules",
+          "version": "0.26.0"
+        },
+        {
+          "name": "rosdistro",
+          "version": "1.0.1"
+        },
+        {
+          "name": "rosdistro-modules",
+          "version": "1.0.1"
+        },
+        {
+          "name": "rosgraph-msgs",
+          "version": "1.2.2"
+        },
+        {
+          "name": "rosidl-adapter",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-cli",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-cmake",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-generator-c",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-generator-cpp",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-generator-py",
+          "version": "0.14.6"
+        },
+        {
+          "name": "rosidl-parser",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-runtime-py",
+          "version": "0.9.3"
+        },
+        {
+          "name": "rosidl-typesupport-c",
+          "version": "2.0.2"
+        },
+        {
+          "name": "rosidl-typesupport-cpp",
+          "version": "2.0.2"
+        },
+        {
+          "name": "rosidl-typesupport-fastrtps-c",
+          "version": "2.2.4"
+        },
+        {
+          "name": "rosidl-typesupport-fastrtps-cpp",
+          "version": "2.2.4"
+        },
+        {
+          "name": "rosidl-typesupport-introspection-c",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rosidl-typesupport-introspection-cpp",
+          "version": "3.1.8"
+        },
+        {
+          "name": "rospkg-modules",
+          "version": "1.6.1"
+        },
+        {
+          "name": "rpyutils",
+          "version": "0.2.2"
+        },
+        {
+          "name": "rqt-action",
+          "version": "2.0.1"
+        },
+        {
+          "name": "rqt-bag",
+          "version": "1.1.5"
+        },
+        {
+          "name": "rqt-bag-plugins",
+          "version": "1.1.5"
+        },
+        {
+          "name": "rqt-console",
+          "version": "2.0.3"
+        },
+        {
+          "name": "rqt-graph",
+          "version": "1.3.1"
+        },
+        {
+          "name": "rqt-gui",
+          "version": "1.1.9"
+        },
+        {
+          "name": "rqt-gui-py",
+          "version": "1.1.9"
+        },
+        {
+          "name": "rqt-msg",
+          "version": "1.2.0"
+        },
+        {
+          "name": "rqt-plot",
+          "version": "1.1.5"
+        },
+        {
+          "name": "rqt-publisher",
+          "version": "1.5.0"
+        },
+        {
+          "name": "rqt-py-common",
+          "version": "1.1.9"
+        },
+        {
+          "name": "rqt-py-console",
+          "version": "1.0.2"
+        },
+        {
+          "name": "rqt-reconfigure",
+          "version": "1.1.2"
+        },
+        {
+          "name": "rqt-service-caller",
+          "version": "1.0.5"
+        },
+        {
+          "name": "rqt-shell",
+          "version": "1.0.2"
+        },
+        {
+          "name": "rqt-srv",
+          "version": "1.0.3"
+        },
+        {
+          "name": "rqt-topic",
+          "version": "1.5.0"
+        },
+        {
+          "name": "scikit-learn",
+          "version": "1.7.2"
+        },
+        {
+          "name": "scipy",
+          "version": "1.8.0"
+        },
+        {
+          "name": "screen-resolution-extra",
+          "version": "0.0.0"
+        },
+        {
+          "name": "scripts",
+          "version": "3.9.0"
+        },
+        {
+          "name": "SecretStorage",
+          "version": "3.3.1"
+        },
+        {
+          "name": "sensor-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "sensor-msgs-py",
+          "version": "4.9.0"
+        },
+        {
+          "name": "service-identity",
+          "version": "18.1.0"
+        },
+        {
+          "name": "setuptools",
+          "version": "59.6.0"
+        },
+        {
+          "name": "shape-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "six",
+          "version": "1.16.0"
+        },
+        {
+          "name": "snowballstemmer",
+          "version": "2.2.0"
+        },
+        {
+          "name": "sos",
+          "version": "4.9.2"
+        },
+        {
+          "name": "soupsieve",
+          "version": "2.3.1"
+        },
+        {
+          "name": "srdfdom",
+          "version": "2.0.7"
+        },
+        {
+          "name": "sros2",
+          "version": "0.10.7"
+        },
+        {
+          "name": "ssh-import-id",
+          "version": "5.11"
+        },
+        {
+          "name": "stack-data",
+          "version": "0.6.3"
+        },
+        {
+          "name": "statistics-msgs",
+          "version": "1.2.2"
+        },
+        {
+          "name": "std-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "std-srvs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "stereo-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "sympy",
+          "version": "1.9"
+        },
+        {
+          "name": "systemd-python",
+          "version": "234"
+        },
+        {
+          "name": "teleop-twist-keyboard",
+          "version": "2.4.1"
+        },
+        {
+          "name": "terminator",
+          "version": "2.1.1"
+        },
+        {
+          "name": "tf2-geometry-msgs",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-kdl",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-msgs",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-py",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-ros-py",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-sensor-msgs",
+          "version": "0.25.18"
+        },
+        {
+          "name": "tf2-tools",
+          "version": "0.25.18"
+        },
+        {
+          "name": "threadpoolctl",
+          "version": "3.6.0"
+        },
+        {
+          "name": "toml",
+          "version": "0.10.2"
+        },
+        {
+          "name": "tomli",
+          "version": "2.4.1"
+        },
+        {
+          "name": "topic-monitor",
+          "version": "0.20.7"
+        },
+        {
+          "name": "traitlets",
+          "version": "5.14.3"
+        },
+        {
+          "name": "trajectory-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "turtlesim",
+          "version": "1.4.3"
+        },
+        {
+          "name": "Twisted",
+          "version": "22.1.0"
+        },
+        {
+          "name": "typeguard",
+          "version": "2.2.2"
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.15.0"
+        },
+        {
+          "name": "tzdata",
+          "version": "2026.1"
+        },
+        {
+          "name": "ubuntu-drivers-common",
+          "version": "0.0.0"
+        },
+        {
+          "name": "ubuntu-pro-client",
+          "version": "8001"
+        },
+        {
+          "name": "ufoLib2",
+          "version": "0.13.1"
+        },
+        {
+          "name": "ufw",
+          "version": "0.36.1"
+        },
+        {
+          "name": "unattended-upgrades",
+          "version": "0.1"
+        },
+        {
+          "name": "unicodedata2",
+          "version": "14.0.0"
+        },
+        {
+          "name": "unique-identifier-msgs",
+          "version": "2.2.1"
+        },
+        {
+          "name": "urdfdom-py",
+          "version": "1.2.1"
+        },
+        {
+          "name": "urllib3",
+          "version": "1.26.5"
+        },
+        {
+          "name": "usb-creator",
+          "version": "0.3.7"
+        },
+        {
+          "name": "vcstool",
+          "version": "0.3.0"
+        },
+        {
+          "name": "vcstools",
+          "version": "0.1.42"
+        },
+        {
+          "name": "vision-msgs",
+          "version": "4.1.1"
+        },
+        {
+          "name": "visualization-msgs",
+          "version": "4.9.0"
+        },
+        {
+          "name": "wadllib",
+          "version": "1.3.6"
+        },
+        {
+          "name": "wcwidth",
+          "version": "0.6.0"
+        },
+        {
+          "name": "webencodings",
+          "version": "0.5.1"
+        },
+        {
+          "name": "Werkzeug",
+          "version": "3.1.8"
+        },
+        {
+          "name": "wheel",
+          "version": "0.37.1"
+        },
+        {
+          "name": "widgetsnbextension",
+          "version": "4.0.15"
+        },
+        {
+          "name": "wrapt",
+          "version": "1.13.3"
+        },
+        {
+          "name": "xacro",
+          "version": "2.1.1"
+        },
+        {
+          "name": "xdg",
+          "version": "5"
+        },
+        {
+          "name": "xkit",
+          "version": "0.0.0"
+        },
+        {
+          "name": "zipp",
+          "version": "1.0.0"
+        },
+        {
+          "name": "zope.interface",
+          "version": "5.4.0"
+        }
+      ],
+      "resolved_executable": "/usr/bin/python3",
+      "returncode": 0,
+      "stderr": "WARNING: The directory '${HOME}/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.",
+      "stdout": "[{\"name\": \"ackermann-msgs\", \"version\": \"2.0.2\"}, {\"name\": \"action-msgs\", \"version\": \"1.2.2\"}, {\"name\": \"action-tutorials-interfaces\", \"version\": \"0.20.7\"}, {\"name\": \"action-tutorials-py\", \"version\": \"0.20.7\"}, {\"name\": \"actionlib-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"addict\", \"version\": \"2.4.0\"}, {\"name\": \"ament-cmake-test\", \"version\": \"1.3.12\"}, {\"name\": \"ament-copyright\", \"version\": \"0.12.14\"}, {\"name\": \"ament-cppcheck\", \"version\": \"0.12.14\"}, {\"name\": \"ament-cpplint\", \"version\": \"0.12.14\"}, {\"name\": \"ament-flake8\", \"version\": \"0.12.14\"}, {\"name\": \"ament-index-python\", \"version\": \"1.4.0\"}, {\"name\": \"ament-lint\", \"version\": \"0.12.14\"}, {\"name\": \"ament-lint-cmake\", \"version\": \"0.12.14\"}, {\"name\": \"ament-package\", \"version\": \"0.14.1\"}, {\"name\": \"ament-pep257\", \"version\": \"0.12.14\"}, {\"name\": \"ament-uncrustify\", \"version\": \"0.12.14\"}, {\"name\": \"ament-xmllint\", \"version\": \"0.12.14\"}, {\"name\": \"angles\", \"version\": \"1.15.0\"}, {\"name\": \"appdirs\", \"version\": \"1.4.4\"}, {\"name\": \"apturl\", \"version\": \"0.5.2\"}, {\"name\": \"argcomplete\", \"version\": \"1.8.1\"}, {\"name\": \"asttokens\", \"version\": \"3.0.1\"}, {\"name\": \"attrs\", \"version\": \"21.2.0\"}, {\"name\": \"Automat\", \"version\": \"20.2.0\"}, {\"name\": \"Babel\", \"version\": \"2.8.0\"}, {\"name\": \"bcrypt\", \"version\": \"3.2.0\"}, {\"name\": \"beautifulsoup4\", \"version\": \"4.10.0\"}, {\"name\": \"beniget\", \"version\": \"0.4.1\"}, {\"name\": \"blinker\", \"version\": \"1.9.0\"}, {\"name\": \"bloom\", \"version\": \"0.13.0\"}, {\"name\": \"breezy\", \"version\": \"3.2.1\"}, {\"name\": \"Brlapi\", \"version\": \"0.8.3\"}, {\"name\": \"Brotli\", \"version\": \"1.0.9\"}, {\"name\": \"builtin-interfaces\", \"version\": \"1.2.2\"}, {\"name\": \"catkin-pkg\", \"version\": \"1.1.0\"}, {\"name\": \"catkin-pkg-modules\", \"version\": \"1.1.0\"}, {\"name\": \"certifi\", \"version\": \"2020.6.20\"}, {\"name\": \"chardet\", \"version\": \"4.0.0\"}, {\"name\": \"click\", \"version\": \"8.0.3\"}, {\"name\": \"cloud-init\", \"version\": \"25.2\"}, {\"name\": \"cmeel\", \"version\": \"0.59.0\"}, {\"name\": \"colcon-argcomplete\", \"version\": \"0.3.3\"}, {\"name\": \"colcon-bash\", \"version\": \"0.5.0\"}, {\"name\": \"colcon-cd\", \"version\": \"0.2.1\"}, {\"name\": \"colcon-cmake\", \"version\": \"0.2.29\"}, {\"name\": \"colcon-common-extensions\", \"version\": \"0.3.0\"}, {\"name\": \"colcon-core\", \"version\": \"0.20.1\"}, {\"name\": \"colcon-defaults\", \"version\": \"0.2.9\"}, {\"name\": \"colcon-devtools\", \"version\": \"0.3.0\"}, {\"name\": \"colcon-installed-package-information\", \"version\": \"0.2.1\"}, {\"name\": \"colcon-library-path\", \"version\": \"0.2.1\"}, {\"name\": \"colcon-metadata\", \"version\": \"0.2.5\"}, {\"name\": \"colcon-mixin\", \"version\": \"0.2.3\"}, {\"name\": \"colcon-notification\", \"version\": \"0.3.0\"}, {\"name\": \"colcon-output\", \"version\": \"0.2.13\"}, {\"name\": \"colcon-override-check\", \"version\": \"0.0.1\"}, {\"name\": \"colcon-package-information\", \"version\": \"0.4.0\"}, {\"name\": \"colcon-package-selection\", \"version\": \"0.2.10\"}, {\"name\": \"colcon-parallel-executor\", \"version\": \"0.3.0\"}, {\"name\": \"colcon-pkg-config\", \"version\": \"0.1.0\"}, {\"name\": \"colcon-powershell\", \"version\": \"0.4.0\"}, {\"name\": \"colcon-python-setup-py\", \"version\": \"0.2.9\"}, {\"name\": \"colcon-recursive-crawl\", \"version\": \"0.2.3\"}, {\"name\": \"colcon-ros\", \"version\": \"0.5.0\"}, {\"name\": \"colcon-test-result\", \"version\": \"0.3.8\"}, {\"name\": \"colcon-zsh\", \"version\": \"0.5.0\"}, {\"name\": \"colorama\", \"version\": \"0.4.4\"}, {\"name\": \"comm\", \"version\": \"0.2.3\"}, {\"name\": \"command-not-found\", \"version\": \"0.3\"}, {\"name\": \"composition-interfaces\", \"version\": \"1.2.2\"}, {\"name\": \"ConfigArgParse\", \"version\": \"1.7.5\"}, {\"name\": \"configobj\", \"version\": \"5.0.6\"}, {\"name\": \"constantly\", \"version\": \"15.1.0\"}, {\"name\": \"control-msgs\", \"version\": \"4.8.0\"}, {\"name\": \"controller-manager\", \"version\": \"2.53.0\"}, {\"name\": \"controller-manager-msgs\", \"version\": \"2.53.0\"}, {\"name\": \"cov-core\", \"version\": \"1.15.0\"}, {\"name\": \"coverage\", \"version\": \"6.2\"}, {\"name\": \"cryptography\", \"version\": \"3.4.8\"}, {\"name\": \"cupshelpers\", \"version\": \"1.0\"}, {\"name\": \"cv-bridge\", \"version\": \"3.2.1\"}, {\"name\": \"cycler\", \"version\": \"0.11.0\"}, {\"name\": \"dash\", \"version\": \"4.1.0\"}, {\"name\": \"dbus-python\", \"version\": \"1.2.18\"}, {\"name\": \"decorator\", \"version\": \"4.4.2\"}, {\"name\": \"defer\", \"version\": \"1.0.6\"}, {\"name\": \"demo-nodes-py\", \"version\": \"0.20.7\"}, {\"name\": \"Deprecated\", \"version\": \"1.2.13\"}, {\"name\": \"diagnostic-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"distlib\", \"version\": \"0.3.4\"}, {\"name\": \"distro\", \"version\": \"1.7.0\"}, {\"name\": \"distro-info\", \"version\": \"1.1+ubuntu0.2\"}, {\"name\": \"docutils\", \"version\": \"0.17.1\"}, {\"name\": \"domain-coordinator\", \"version\": \"0.10.0\"}, {\"name\": \"dulwich\", \"version\": \"0.20.31\"}, {\"name\": \"duplicity\", \"version\": \"0.8.21\"}, {\"name\": \"empy\", \"version\": \"3.3.4\"}, {\"name\": \"example-interfaces\", \"version\": \"0.9.3\"}, {\"name\": \"example-robot-data\", \"version\": \"4.4.0\"}, {\"name\": \"examples-rclpy-executors\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-action-client\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-action-server\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-client\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-publisher\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-service\", \"version\": \"0.15.5\"}, {\"name\": \"examples-rclpy-minimal-subscriber\", \"version\": \"0.15.5\"}, {\"name\": \"executing\", \"version\": \"2.2.1\"}, {\"name\": \"fastbencode\", \"version\": \"0.0.5\"}, {\"name\": \"fasteners\", \"version\": \"0.14.1\"}, {\"name\": \"fastimport\", \"version\": \"0.9.14\"}, {\"name\": \"fastjsonschema\", \"version\": \"2.21.2\"}, {\"name\": \"flake8\", \"version\": \"4.0.1\"}, {\"name\": \"flake8-builtins\", \"version\": \"1.5.3\"}, {\"name\": \"flake8-comprehensions\", \"version\": \"3.8.0\"}, {\"name\": \"flake8-docstrings\", \"version\": \"1.6.0\"}, {\"name\": \"flake8-import-order\", \"version\": \"0.18.1\"}, {\"name\": \"flake8-quotes\", \"version\": \"3.3.1\"}, {\"name\": \"Flask\", \"version\": \"3.1.3\"}, {\"name\": \"fonttools\", \"version\": \"4.29.1\"}, {\"name\": \"fs\", \"version\": \"2.4.12\"}, {\"name\": \"future\", \"version\": \"0.18.2\"}, {\"name\": \"gast\", \"version\": \"0.5.2\"}, {\"name\": \"gazebo-msgs\", \"version\": \"3.9.0\"}, {\"name\": \"generate-parameter-library-py\", \"version\": \"0.6.0\"}, {\"name\": \"geometry-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"gpg\", \"version\": \"1.16.0\"}, {\"name\": \"graph-msgs\", \"version\": \"0.2.0\"}, {\"name\": \"html5lib\", \"version\": \"1.1\"}, {\"name\": \"httplib2\", \"version\": \"0.20.2\"}, {\"name\": \"hyperlink\", \"version\": \"21.0.0\"}, {\"name\": \"idna\", \"version\": \"3.3\"}, {\"name\": \"image-geometry\", \"version\": \"3.2.1\"}, {\"name\": \"importlib-metadata\", \"version\": \"4.6.4\"}, {\"name\": \"incremental\", \"version\": \"21.3.0\"}, {\"name\": \"iniconfig\", \"version\": \"1.1.1\"}, {\"name\": \"interactive-markers\", \"version\": \"2.3.2\"}, {\"name\": \"ipython\", \"version\": \"8.39.0\"}, {\"name\": \"itsdangerous\", \"version\": \"2.2.0\"}, {\"name\": \"jedi\", \"version\": \"0.19.2\"}, {\"name\": \"jeepney\", \"version\": \"0.7.1\"}, {\"name\": \"Jinja2\", \"version\": \"3.0.3\"}, {\"name\": \"joblib\", \"version\": \"1.5.3\"}, {\"name\": \"joint-state-publisher\", \"version\": \"2.4.0\"}, {\"name\": \"joint-state-publisher-gui\", \"version\": \"2.4.0\"}, {\"name\": \"jrl-cmakemodules\", \"version\": \"1.1.0\"}, {\"name\": \"jsonpatch\", \"version\": \"1.32\"}, {\"name\": \"jsonpointer\", \"version\": \"2.0\"}, {\"name\": \"jsonschema\", \"version\": \"3.2.0\"}, {\"name\": \"jupyter_core\", \"version\": \"5.9.1\"}, {\"name\": \"jupyterlab_widgets\", \"version\": \"3.0.16\"}, {\"name\": \"keyring\", \"version\": \"23.5.0\"}, {\"name\": \"kiwisolver\", \"version\": \"1.3.2\"}, {\"name\": \"language-selector\", \"version\": \"0.1\"}, {\"name\": \"lark\", \"version\": \"1.1.1\"}, {\"name\": \"laser-geometry\", \"version\": \"2.4.1\"}, {\"name\": \"launch\", \"version\": \"1.0.13\"}, {\"name\": \"launch-param-builder\", \"version\": \"0.1.1\"}, {\"name\": \"launch-ros\", \"version\": \"0.19.13\"}, {\"name\": \"launch-testing\", \"version\": \"1.0.13\"}, {\"name\": \"launch-testing-ros\", \"version\": \"0.19.13\"}, {\"name\": \"launch-xml\", \"version\": \"1.0.13\"}, {\"name\": \"launch-yaml\", \"version\": \"1.0.13\"}, {\"name\": \"launchpadlib\", \"version\": \"1.10.16\"}, {\"name\": \"lazr.restfulclient\", \"version\": \"0.14.4\"}, {\"name\": \"lazr.uri\", \"version\": \"1.0.6\"}, {\"name\": \"lifecycle-msgs\", \"version\": \"1.2.2\"}, {\"name\": \"lockfile\", \"version\": \"0.12.2\"}, {\"name\": \"logging-demo\", \"version\": \"0.20.7\"}, {\"name\": \"louis\", \"version\": \"3.20.0\"}, {\"name\": \"lxml\", \"version\": \"4.8.0\"}, {\"name\": \"lz4\", \"version\": \"3.1.3+dfsg\"}, {\"name\": \"macaroonbakery\", \"version\": \"1.3.1\"}, {\"name\": \"Mako\", \"version\": \"1.1.3\"}, {\"name\": \"map-msgs\", \"version\": \"2.1.0\"}, {\"name\": \"MarkupSafe\", \"version\": \"2.0.1\"}, {\"name\": \"matplotlib\", \"version\": \"3.5.1\"}, {\"name\": \"matplotlib-inline\", \"version\": \"0.2.1\"}, {\"name\": \"mccabe\", \"version\": \"0.6.1\"}, {\"name\": \"mercurial\", \"version\": \"6.1.1\"}, {\"name\": \"message-filters\", \"version\": \"4.3.11\"}, {\"name\": \"monotonic\", \"version\": \"1.6\"}, {\"name\": \"more-itertools\", \"version\": \"8.10.0\"}, {\"name\": \"moveit-configs-utils\", \"version\": \"2.5.9\"}, {\"name\": \"moveit-msgs\", \"version\": \"2.2.1\"}, {\"name\": \"mpi4py\", \"version\": \"3.1.3\"}, {\"name\": \"mpmath\", \"version\": \"0.0.0\"}, {\"name\": \"narwhals\", \"version\": \"2.19.0\"}, {\"name\": \"nav-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"nbformat\", \"version\": \"5.10.4\"}, {\"name\": \"nest-asyncio\", \"version\": \"1.6.0\"}, {\"name\": \"netifaces\", \"version\": \"0.11.0\"}, {\"name\": \"nose2\", \"version\": \"0.9.2\"}, {\"name\": \"notify2\", \"version\": \"0.3\"}, {\"name\": \"numpy\", \"version\": \"1.21.5\"}, {\"name\": \"oauthlib\", \"version\": \"3.2.0\"}, {\"name\": \"object-recognition-msgs\", \"version\": \"2.0.0\"}, {\"name\": \"octomap-msgs\", \"version\": \"2.0.1\"}, {\"name\": \"olefile\", \"version\": \"0.46\"}, {\"name\": \"open3d\", \"version\": \"0.19.0\"}, {\"name\": \"osrf-pycommon\", \"version\": \"2.1.6\"}, {\"name\": \"packaging\", \"version\": \"21.3\"}, {\"name\": \"pandas\", \"version\": \"2.3.3\"}, {\"name\": \"paramiko\", \"version\": \"2.9.3\"}, {\"name\": \"parso\", \"version\": \"0.8.6\"}, {\"name\": \"patiencediff\", \"version\": \"0.2.1\"}, {\"name\": \"pcl-msgs\", \"version\": \"1.0.0\"}, {\"name\": \"pendulum-msgs\", \"version\": \"0.20.7\"}, {\"name\": \"pexpect\", \"version\": \"4.8.0\"}, {\"name\": \"Pillow\", \"version\": \"9.0.1\"}, {\"name\": \"pinocchio\", \"version\": \"0.4.3\"}, {\"name\": \"pip\", \"version\": \"22.0.2\"}, {\"name\": \"platformdirs\", \"version\": \"4.9.6\"}, {\"name\": \"plotly\", \"version\": \"6.7.0\"}, {\"name\": \"pluggy\", \"version\": \"0.13.0\"}, {\"name\": \"ply\", \"version\": \"3.11\"}, {\"name\": \"prompt_toolkit\", \"version\": \"3.0.52\"}, {\"name\": \"protobuf\", \"version\": \"3.12.4\"}, {\"name\": \"psutil\", \"version\": \"5.9.0\"}, {\"name\": \"ptyprocess\", \"version\": \"0.7.0\"}, {\"name\": \"pure_eval\", \"version\": \"0.2.3\"}, {\"name\": \"py\", \"version\": \"1.10.0\"}, {\"name\": \"pyasn1\", \"version\": \"0.4.8\"}, {\"name\": \"pyasn1-modules\", \"version\": \"0.2.1\"}, {\"name\": \"pycairo\", \"version\": \"1.20.1\"}, {\"name\": \"pycodestyle\", \"version\": \"2.8.0\"}, {\"name\": \"pycups\", \"version\": \"2.0.1\"}, {\"name\": \"pydocstyle\", \"version\": \"6.1.1\"}, {\"name\": \"pydot\", \"version\": \"1.4.2\"}, {\"name\": \"pyflakes\", \"version\": \"2.4.0\"}, {\"name\": \"PyGithub\", \"version\": \"1.55\"}, {\"name\": \"Pygments\", \"version\": \"2.11.2\"}, {\"name\": \"PyGObject\", \"version\": \"3.42.1\"}, {\"name\": \"pygraphviz\", \"version\": \"1.7\"}, {\"name\": \"PyHamcrest\", \"version\": \"2.0.2\"}, {\"name\": \"PyJWT\", \"version\": \"2.3.0\"}, {\"name\": \"pymacaroons\", \"version\": \"0.13.0\"}, {\"name\": \"PyNaCl\", \"version\": \"1.5.0\"}, {\"name\": \"pyOpenSSL\", \"version\": \"21.0.0\"}, {\"name\": \"pyparsing\", \"version\": \"2.4.7\"}, {\"name\": \"PyQt5\", \"version\": \"5.15.6\"}, {\"name\": \"PyQt5-sip\", \"version\": \"12.9.1\"}, {\"name\": \"pyquaternion\", \"version\": \"0.9.9\"}, {\"name\": \"pyrealsense2\", \"version\": \"2.58.3.10794\"}, {\"name\": \"pyRFC3339\", \"version\": \"1.1\"}, {\"name\": \"pyrsistent\", \"version\": \"0.18.1\"}, {\"name\": \"pyserial\", \"version\": \"3.5\"}, {\"name\": \"pytest\", \"version\": \"6.2.5\"}, {\"name\": \"pytest-cov\", \"version\": \"3.0.0\"}, {\"name\": \"python-apt\", \"version\": \"2.4.0+ubuntu4.1\"}, {\"name\": \"python-dateutil\", \"version\": \"2.9.0.post0\"}, {\"name\": \"python-debian\", \"version\": \"0.1.43+ubuntu1.1\"}, {\"name\": \"python-gitlab\", \"version\": \"2.10.1\"}, {\"name\": \"python-magic\", \"version\": \"0.4.24\"}, {\"name\": \"python-qt-binding\", \"version\": \"1.1.3\"}, {\"name\": \"pythran\", \"version\": \"0.10.0\"}, {\"name\": \"pytz\", \"version\": \"2022.1\"}, {\"name\": \"pyxdg\", \"version\": \"0.27\"}, {\"name\": \"PyYAML\", \"version\": \"5.4.1\"}, {\"name\": \"qt-dotgraph\", \"version\": \"2.2.4\"}, {\"name\": \"qt-gui\", \"version\": \"2.2.4\"}, {\"name\": \"qt-gui-cpp\", \"version\": \"2.2.4\"}, {\"name\": \"qt-gui-py-common\", \"version\": \"2.2.4\"}, {\"name\": \"quality-of-service-demo-py\", \"version\": \"0.20.7\"}, {\"name\": \"rcl-interfaces\", \"version\": \"1.2.2\"}, {\"name\": \"rclpy\", \"version\": \"3.3.19\"}, {\"name\": \"rcutils\", \"version\": \"5.1.8\"}, {\"name\": \"reportlab\", \"version\": \"3.6.8\"}, {\"name\": \"requests\", \"version\": \"2.25.1\"}, {\"name\": \"requests-toolbelt\", \"version\": \"0.9.1\"}, {\"name\": \"resource-retriever\", \"version\": \"3.1.3\"}, {\"name\": \"retrying\", \"version\": \"1.4.2\"}, {\"name\": \"rmw-dds-common\", \"version\": \"1.6.0\"}, {\"name\": \"roman\", \"version\": \"3.3\"}, {\"name\": \"ros2action\", \"version\": \"0.18.15\"}, {\"name\": \"ros2bag\", \"version\": \"0.15.15\"}, {\"name\": \"ros2cli\", \"version\": \"0.18.15\"}, {\"name\": \"ros2component\", \"version\": \"0.18.15\"}, {\"name\": \"ros2controlcli\", \"version\": \"2.53.0\"}, {\"name\": \"ros2doctor\", \"version\": \"0.18.15\"}, {\"name\": \"ros2interface\", \"version\": \"0.18.15\"}, {\"name\": \"ros2launch\", \"version\": \"0.19.13\"}, {\"name\": \"ros2lifecycle\", \"version\": \"0.18.15\"}, {\"name\": \"ros2multicast\", \"version\": \"0.18.15\"}, {\"name\": \"ros2node\", \"version\": \"0.18.15\"}, {\"name\": \"ros2param\", \"version\": \"0.18.15\"}, {\"name\": \"ros2pkg\", \"version\": \"0.18.15\"}, {\"name\": \"ros2plugin\", \"version\": \"5.1.3\"}, {\"name\": \"ros2run\", \"version\": \"0.18.15\"}, {\"name\": \"ros2service\", \"version\": \"0.18.15\"}, {\"name\": \"ros2topic\", \"version\": \"0.18.15\"}, {\"name\": \"rosbag2-interfaces\", \"version\": \"0.15.15\"}, {\"name\": \"rosbag2-py\", \"version\": \"0.15.15\"}, {\"name\": \"rosdep\", \"version\": \"0.26.0\"}, {\"name\": \"rosdep-modules\", \"version\": \"0.26.0\"}, {\"name\": \"rosdistro\", \"version\": \"1.0.1\"}, {\"name\": \"rosdistro-modules\", \"version\": \"1.0.1\"}, {\"name\": \"rosgraph-msgs\", \"version\": \"1.2.2\"}, {\"name\": \"rosidl-adapter\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-cli\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-cmake\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-generator-c\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-generator-cpp\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-generator-py\", \"version\": \"0.14.6\"}, {\"name\": \"rosidl-parser\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-runtime-py\", \"version\": \"0.9.3\"}, {\"name\": \"rosidl-typesupport-c\", \"version\": \"2.0.2\"}, {\"name\": \"rosidl-typesupport-cpp\", \"version\": \"2.0.2\"}, {\"name\": \"rosidl-typesupport-fastrtps-c\", \"version\": \"2.2.4\"}, {\"name\": \"rosidl-typesupport-fastrtps-cpp\", \"version\": \"2.2.4\"}, {\"name\": \"rosidl-typesupport-introspection-c\", \"version\": \"3.1.8\"}, {\"name\": \"rosidl-typesupport-introspection-cpp\", \"version\": \"3.1.8\"}, {\"name\": \"rospkg-modules\", \"version\": \"1.6.1\"}, {\"name\": \"rpyutils\", \"version\": \"0.2.2\"}, {\"name\": \"rqt-action\", \"version\": \"2.0.1\"}, {\"name\": \"rqt-bag\", \"version\": \"1.1.5\"}, {\"name\": \"rqt-bag-plugins\", \"version\": \"1.1.5\"}, {\"name\": \"rqt-console\", \"version\": \"2.0.3\"}, {\"name\": \"rqt-graph\", \"version\": \"1.3.1\"}, {\"name\": \"rqt-gui\", \"version\": \"1.1.9\"}, {\"name\": \"rqt-gui-py\", \"version\": \"1.1.9\"}, {\"name\": \"rqt-msg\", \"version\": \"1.2.0\"}, {\"name\": \"rqt-plot\", \"version\": \"1.1.5\"}, {\"name\": \"rqt-publisher\", \"version\": \"1.5.0\"}, {\"name\": \"rqt-py-common\", \"version\": \"1.1.9\"}, {\"name\": \"rqt-py-console\", \"version\": \"1.0.2\"}, {\"name\": \"rqt-reconfigure\", \"version\": \"1.1.2\"}, {\"name\": \"rqt-service-caller\", \"version\": \"1.0.5\"}, {\"name\": \"rqt-shell\", \"version\": \"1.0.2\"}, {\"name\": \"rqt-srv\", \"version\": \"1.0.3\"}, {\"name\": \"rqt-topic\", \"version\": \"1.5.0\"}, {\"name\": \"scikit-learn\", \"version\": \"1.7.2\"}, {\"name\": \"scipy\", \"version\": \"1.8.0\"}, {\"name\": \"screen-resolution-extra\", \"version\": \"0.0.0\"}, {\"name\": \"scripts\", \"version\": \"3.9.0\"}, {\"name\": \"SecretStorage\", \"version\": \"3.3.1\"}, {\"name\": \"sensor-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"sensor-msgs-py\", \"version\": \"4.9.0\"}, {\"name\": \"service-identity\", \"version\": \"18.1.0\"}, {\"name\": \"setuptools\", \"version\": \"59.6.0\"}, {\"name\": \"shape-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"six\", \"version\": \"1.16.0\"}, {\"name\": \"snowballstemmer\", \"version\": \"2.2.0\"}, {\"name\": \"sos\", \"version\": \"4.9.2\"}, {\"name\": \"soupsieve\", \"version\": \"2.3.1\"}, {\"name\": \"srdfdom\", \"version\": \"2.0.7\"}, {\"name\": \"sros2\", \"version\": \"0.10.7\"}, {\"name\": \"ssh-import-id\", \"version\": \"5.11\"}, {\"name\": \"stack-data\", \"version\": \"0.6.3\"}, {\"name\": \"statistics-msgs\", \"version\": \"1.2.2\"}, {\"name\": \"std-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"std-srvs\", \"version\": \"4.9.0\"}, {\"name\": \"stereo-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"sympy\", \"version\": \"1.9\"}, {\"name\": \"systemd-python\", \"version\": \"234\"}, {\"name\": \"teleop-twist-keyboard\", \"version\": \"2.4.1\"}, {\"name\": \"terminator\", \"version\": \"2.1.1\"}, {\"name\": \"tf2-geometry-msgs\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-kdl\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-msgs\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-py\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-ros-py\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-sensor-msgs\", \"version\": \"0.25.18\"}, {\"name\": \"tf2-tools\", \"version\": \"0.25.18\"}, {\"name\": \"threadpoolctl\", \"version\": \"3.6.0\"}, {\"name\": \"toml\", \"version\": \"0.10.2\"}, {\"name\": \"tomli\", \"version\": \"2.4.1\"}, {\"name\": \"topic-monitor\", \"version\": \"0.20.7\"}, {\"name\": \"traitlets\", \"version\": \"5.14.3\"}, {\"name\": \"trajectory-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"turtlesim\", \"version\": \"1.4.3\"}, {\"name\": \"Twisted\", \"version\": \"22.1.0\"}, {\"name\": \"typeguard\", \"version\": \"2.2.2\"}, {\"name\": \"typing_extensions\", \"version\": \"4.15.0\"}, {\"name\": \"tzdata\", \"version\": \"2026.1\"}, {\"name\": \"ubuntu-drivers-common\", \"version\": \"0.0.0\"}, {\"name\": \"ubuntu-pro-client\", \"version\": \"8001\"}, {\"name\": \"ufoLib2\", \"version\": \"0.13.1\"}, {\"name\": \"ufw\", \"version\": \"0.36.1\"}, {\"name\": \"unattended-upgrades\", \"version\": \"0.1\"}, {\"name\": \"unicodedata2\", \"version\": \"14.0.0\"}, {\"name\": \"unique-identifier-msgs\", \"version\": \"2.2.1\"}, {\"name\": \"urdfdom-py\", \"version\": \"1.2.1\"}, {\"name\": \"urllib3\", \"version\": \"1.26.5\"}, {\"name\": \"usb-creator\", \"version\": \"0.3.7\"}, {\"name\": \"vcstool\", \"version\": \"0.3.0\"}, {\"name\": \"vcstools\", \"version\": \"0.1.42\"}, {\"name\": \"vision-msgs\", \"version\": \"4.1.1\"}, {\"name\": \"visualization-msgs\", \"version\": \"4.9.0\"}, {\"name\": \"wadllib\", \"version\": \"1.3.6\"}, {\"name\": \"wcwidth\", \"version\": \"0.6.0\"}, {\"name\": \"webencodings\", \"version\": \"0.5.1\"}, {\"name\": \"Werkzeug\", \"version\": \"3.1.8\"}, {\"name\": \"wheel\", \"version\": \"0.37.1\"}, {\"name\": \"widgetsnbextension\", \"version\": \"4.0.15\"}, {\"name\": \"wrapt\", \"version\": \"1.13.3\"}, {\"name\": \"xacro\", \"version\": \"2.1.1\"}, {\"name\": \"xdg\", \"version\": \"5\"}, {\"name\": \"xkit\", \"version\": \"0.0.0\"}, {\"name\": \"zipp\", \"version\": \"1.0.0\"}, {\"name\": \"zope.interface\", \"version\": \"5.4.0\"}]",
+      "timed_out": false
+    },
+    "prefix": "/usr",
+    "torch_runtime": {
+      "skipped": "torch not found"
+    },
+    "version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+    "version_info": [
+      3,
+      10,
+      12,
+      "final",
+      0
+    ]
+  },
+  "role": "terminal2",
+  "role_checks": [
+    {
+      "code": "NO_ROS_DISTRO_PATH_MIX",
+      "message": "Humble/Rolling path \ud63c\uc7ac \uc5c6\uc74c",
+      "status": "PASS"
+    },
+    {
+      "code": "NO_MULTIPLE_CONDA_LIBRARY_ROOTS",
+      "message": "\ub2e8\uc77c Conda library root",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_MODULE_RCLPY",
+      "message": "Python module rclpy \ubc1c\uacac",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_MODULE_CONTROL_MSGS",
+      "message": "Python module control_msgs \ubc1c\uacac",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_MODULE_SENSOR_MSGS",
+      "message": "Python module sensor_msgs \ubc1c\uacac",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_MODULE_STD_SRVS",
+      "message": "Python module std_srvs \ubc1c\uacac",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_MODULE_TRAJECTORY_MSGS",
+      "message": "Python module trajectory_msgs \ubc1c\uacac",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_IMPORT_RCLPY",
+      "message": "Python import rclpy \uc131\uacf5",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_IMPORT_CONTROL_MSGS",
+      "message": "Python import control_msgs \uc131\uacf5",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_IMPORT_SENSOR_MSGS",
+      "message": "Python import sensor_msgs \uc131\uacf5",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_IMPORT_STD_SRVS",
+      "message": "Python import std_srvs \uc131\uacf5",
+      "status": "PASS"
+    },
+    {
+      "code": "TERMINAL2_IMPORT_TRAJECTORY_MSGS",
+      "message": "Python import trajectory_msgs \uc131\uacf5",
+      "status": "PASS"
+    },
+    {
+      "code": "T2_SYSTEM_PYTHON",
+      "message": "/usr/bin/python3 \uc0ac\uc6a9",
+      "status": "PASS"
+    },
+    {
+      "code": "T2_NO_CONDA",
+      "message": "Conda \ube44\ud65c\uc131",
+      "status": "PASS"
+    },
+    {
+      "code": "T2_HUMBLE",
+      "message": "ROS Humble \ud65c\uc131",
+      "status": "PASS"
+    },
+    {
+      "code": "T2_HOST",
+      "message": "host \uc2e4\ud589",
+      "status": "PASS"
+    },
+    {
+      "code": "T2_NO_ISAAC_NATIVE_LIBRARY_LEAK",
+      "message": "Isaac native library \ubbf8\ub178\ucd9c",
+      "status": "PASS"
+    },
+    {
+      "code": "RMW_FASTRTPS_OR_DEFAULT",
+      "message": "RMW=rmw_fastrtps_cpp",
+      "status": "PASS"
+    }
+  ],
+  "ros": {
+    "environment": {
+      "AMENT_PREFIX_PATH": "/opt/ros/humble",
+      "CMAKE_PREFIX_PATH": null,
+      "COLCON_PREFIX_PATH": null,
+      "RMW_IMPLEMENTATION": "rmw_fastrtps_cpp",
+      "ROS_DISTRO": "humble",
+      "ROS_DOMAIN_ID": "229",
+      "ROS_LOCALHOST_ONLY": "0",
+      "ROS_PYTHON_VERSION": "3",
+      "ROS_VERSION": "2"
+    },
+    "graph_query_performed": false,
+    "interfaces": {
+      "control_msgs/action/FollowJointTrajectory": {
+        "command": [
+          "ros2",
+          "interface",
+          "show",
+          "control_msgs/action/FollowJointTrajectory"
+        ],
+        "definition_sha256": "75db4364deaad63620fbb9267a7ddd1757c5f41ce9cbc72b8bf3e27218af13fa",
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "# The trajectory for all revolute, continuous or prismatic joints\ntrajectory_msgs/JointTrajectory trajectory\n\tstd_msgs/Header header\n\t\tbuiltin_interfaces/Time stamp\n\t\t\tint32 sec\n\t\t\tuint32 nanosec\n\t\tstring frame_id\n\tstring[] joint_names\n\tJointTrajectoryPoint[] points\n\t\tfloat64[] positions\n\t\tfloat64[] velocities\n\t\tfloat64[] accelerations\n\t\tfloat64[] effort\n\t\tbuiltin_interfaces/Duration time_from_start\n\t\t\tint32 sec\n\t\t\tuint32 nanosec\n# The trajectory for all planar or floating joints (i.e. individual joints with more than one DOF)\ntrajectory_msgs/MultiDOFJointTrajectory multi_dof_trajectory\n\tstd_msgs/Header header\n\t\tbuiltin_interfaces/Time stamp\n\t\t\tint32 sec\n\t\t\tuint32 nanosec\n\t\tstring frame_id\n\tstring[] joint_names\n\tMultiDOFJointTrajectoryPoint[] points\n\t\tgeometry_msgs/Transform[] transforms\n\t\t\tVector3 translation\n\t\t\t\tfloat64 x\n\t\t\t\tfloat64 y\n\t\t\t\tfloat64 z\n\t\t\tQuaternion rotation\n\t\t\t\tfloat64 x 0\n\t\t\t\tfloat64 y 0\n\t\t\t\tfloat64 z 0\n\t\t\t\tfloat64 w 1\n\t\tgeometry_msgs/Twist[] velocities\n\t\t\tVector3  linear\n\t\t\t\tfloat64 x\n\t\t\t\tfloat64 y\n\t\t\t\tfloat64 z\n\t\t\tVector3  angular\n\t\t\t\tfloat64 x\n\t\t\t\tfloat64 y\n\t\t\t\tfloat64 z\n\t\tgeometry_msgs/Twist[] accelerations\n\t\t\tVector3  linear\n\t\t\t\tfloat64 x\n\t\t\t\tfloat64 y\n\t\t\t\tfloat64 z\n\t\t\tVector3  angular\n\t\t\t\tfloat64 x\n\t\t\t\tfloat64 y\n\t\t\t\tfloat64 z\n\t\tbuiltin_interfaces/Duration time_from_start\n\t\t\tint32 sec\n\t\t\tuint32 nanosec\n\n# Tolerances for the trajectory.  If the measured joint values fall\n# outside the tolerances the trajectory goal is aborted.  Any\n# tolerances that are not specified (by being omitted or set to 0) are\n# set to the defaults for the action server (often taken from the\n# parameter server).\n\n# Tolerances applied to the joints as the trajectory is executed.  If\n# violated, the goal aborts with error_code set to\n# PATH_TOLERANCE_VIOLATED.\nJointTolerance[] path_tolerance\n\t#\n\tstring name\n\tfloat64 position  #\n\tfloat64 velocity  #\n\tfloat64 acceleration  #\nJointComponentTolerance[] component_path_tolerance\n\tuint16 X_AXIS=1\n\tuint16 Y_AXIS=2\n\tuint16 Z_AXIS=3\n\tuint16 TRANSLATION=4\n\tuint16 ROTATION=5\n\tstring joint_name\n\tuint16 component\n\tfloat64 position\n\tfloat64 velocity\n\tfloat64 acceleration\n\n# To report success, the joints must be within goal_tolerance of the\n# final trajectory value.  The goal must be achieved by time the\n# trajectory ends plus goal_time_tolerance.  (goal_time_tolerance\n# allows some leeway in time, so that the trajectory goal can still\n# succeed even if the joints reach the goal some time after the\n# precise end time of the trajectory).\n#\n# If the joints are not within goal_tolerance after \"trajectory finish\n# time\" + goal_time_tolerance, the goal aborts with error_code set to\n# GOAL_TOLERANCE_VIOLATED\nJointTolerance[] goal_tolerance\n\t#\n\tstring name\n\tfloat64 position  #\n\tfloat64 velocity  #\n\tfloat64 acceleration  #\nJointComponentTolerance[] component_goal_tolerance\n\tuint16 X_AXIS=1\n\tuint16 Y_AXIS=2\n\tuint16 Z_AXIS=3\n\tuint16 TRANSLATION=4\n\tuint16 ROTATION=5\n\tstring joint_name\n\tuint16 component\n\tfloat64 position\n\tfloat64 velocity\n\tfloat64 acceleration\nbuiltin_interfaces/Duration goal_time_tolerance\n\tint32 sec\n\tuint32 nanosec\n\n---\nint32 error_code\nint32 SUCCESSFUL = 0\nint32 INVALID_GOAL = -1\nint32 INVALID_JOINTS = -2\nint32 OLD_HEADER_TIMESTAMP = -3\nint32 PATH_TOLERANCE_VIOLATED = -4\nint32 GOAL_TOLERANCE_VIOLATED = -5\n\n# Human readable description of the error code. Contains complementary\n# information that is especially useful when execution fails, for instance:\n# - INVALID_GOAL: The reason for the invalid goal (e.g., the requested\n#   trajectory is in the past).\n# - INVALID_JOINTS: The mismatch between the expected controller joints\n#   and those provided in the goal.\n# - PATH_TOLERANCE_VIOLATED and GOAL_TOLERANCE_VIOLATED: Which joint\n#   violated which tolerance, and by how much.\nstring error_string\n\n---\nstd_msgs/Header header\n\tbuiltin_interfaces/Time stamp\n\t\tint32 sec\n\t\tuint32 nanosec\n\tstring frame_id\nstring[] joint_names\ntrajectory_msgs/JointTrajectoryPoint desired\n\tfloat64[] positions\n\tfloat64[] velocities\n\tfloat64[] accelerations\n\tfloat64[] effort\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec\ntrajectory_msgs/JointTrajectoryPoint actual\n\tfloat64[] positions\n\tfloat64[] velocities\n\tfloat64[] accelerations\n\tfloat64[] effort\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec\ntrajectory_msgs/JointTrajectoryPoint error\n\tfloat64[] positions\n\tfloat64[] velocities\n\tfloat64[] accelerations\n\tfloat64[] effort\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec\n\nstring[] multi_dof_joint_names\ntrajectory_msgs/MultiDOFJointTrajectoryPoint multi_dof_desired\n\tgeometry_msgs/Transform[] transforms\n\t\tVector3 translation\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tQuaternion rotation\n\t\t\tfloat64 x 0\n\t\t\tfloat64 y 0\n\t\t\tfloat64 z 0\n\t\t\tfloat64 w 1\n\tgeometry_msgs/Twist[] velocities\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tgeometry_msgs/Twist[] accelerations\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec\ntrajectory_msgs/MultiDOFJointTrajectoryPoint multi_dof_actual\n\tgeometry_msgs/Transform[] transforms\n\t\tVector3 translation\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tQuaternion rotation\n\t\t\tfloat64 x 0\n\t\t\tfloat64 y 0\n\t\t\tfloat64 z 0\n\t\t\tfloat64 w 1\n\tgeometry_msgs/Twist[] velocities\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tgeometry_msgs/Twist[] accelerations\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec\ntrajectory_msgs/MultiDOFJointTrajectoryPoint multi_dof_error\n\tgeometry_msgs/Transform[] transforms\n\t\tVector3 translation\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tQuaternion rotation\n\t\t\tfloat64 x 0\n\t\t\tfloat64 y 0\n\t\t\tfloat64 z 0\n\t\t\tfloat64 w 1\n\tgeometry_msgs/Twist[] velocities\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tgeometry_msgs/Twist[] accelerations\n\t\tVector3  linear\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\t\tVector3  angular\n\t\t\tfloat64 x\n\t\t\tfloat64 y\n\t\t\tfloat64 z\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec",
+        "timed_out": false
+      },
+      "geometry_msgs/msg/Pose": {
+        "command": [
+          "ros2",
+          "interface",
+          "show",
+          "geometry_msgs/msg/Pose"
+        ],
+        "definition_sha256": "4d999f7829bb1278e5b243a65dabfc2bb30c80da92f7c80842ca35a240a02783",
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "# A representation of pose in free space, composed of position and orientation.\n\nPoint position\n\tfloat64 x\n\tfloat64 y\n\tfloat64 z\nQuaternion orientation\n\tfloat64 x 0\n\tfloat64 y 0\n\tfloat64 z 0\n\tfloat64 w 1",
+        "timed_out": false
+      },
+      "sensor_msgs/msg/JointState": {
+        "command": [
+          "ros2",
+          "interface",
+          "show",
+          "sensor_msgs/msg/JointState"
+        ],
+        "definition_sha256": "3c6cb4f9a352497d4b34a1c8f872ba2bcacddadee544241ba018e0533264fc76",
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "# This is a message that holds data to describe the state of a set of torque controlled joints.\n#\n# The state of each joint (revolute or prismatic) is defined by:\n#  * the position of the joint (rad or m),\n#  * the velocity of the joint (rad/s or m/s) and\n#  * the effort that is applied in the joint (Nm or N).\n#\n# Each joint is uniquely identified by its name\n# The header specifies the time at which the joint states were recorded. All the joint states\n# in one message have to be recorded at the same time.\n#\n# This message consists of a multiple arrays, one for each part of the joint state.\n# The goal is to make each of the fields optional. When e.g. your joints have no\n# effort associated with them, you can leave the effort array empty.\n#\n# All arrays in this message should have the same size, or be empty.\n# This is the only way to uniquely associate the joint name with the correct\n# states.\n\nstd_msgs/Header header\n\tbuiltin_interfaces/Time stamp\n\t\tint32 sec\n\t\tuint32 nanosec\n\tstring frame_id\n\nstring[] name\nfloat64[] position\nfloat64[] velocity\nfloat64[] effort",
+        "timed_out": false
+      },
+      "std_msgs/msg/String": {
+        "command": [
+          "ros2",
+          "interface",
+          "show",
+          "std_msgs/msg/String"
+        ],
+        "definition_sha256": "c30c8dddcaaac7a5ce7f80ef5f080c58d02a15d914c80ff62048ca848914da55",
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "# This was originally provided as an example message.\n# It is deprecated as of Foxy\n# It is recommended to create your own semantically meaningful message.\n# However if you would like to continue using this please use the equivalent in example_msgs.\n\nstring data",
+        "timed_out": false
+      },
+      "trajectory_msgs/msg/JointTrajectory": {
+        "command": [
+          "ros2",
+          "interface",
+          "show",
+          "trajectory_msgs/msg/JointTrajectory"
+        ],
+        "definition_sha256": "90a8a55015e9d46cea9d2adf10ad5b10425c056715adffb1919e3169679e1d06",
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "# The header is used to specify the coordinate frame and the reference time for\n# the trajectory durations\nstd_msgs/Header header\n\tbuiltin_interfaces/Time stamp\n\t\tint32 sec\n\t\tuint32 nanosec\n\tstring frame_id\n\n# The names of the active joints in each trajectory point. These names are\n# ordered and must correspond to the values in each trajectory point.\nstring[] joint_names\n\n# Array of trajectory points, which describe the positions, velocities,\n# accelerations and/or efforts of the joints at each time point.\nJointTrajectoryPoint[] points\n\tfloat64[] positions\n\tfloat64[] velocities\n\tfloat64[] accelerations\n\tfloat64[] effort\n\tbuiltin_interfaces/Duration time_from_start\n\t\tint32 sec\n\t\tuint32 nanosec",
+        "timed_out": false
+      }
+    },
+    "packages": {
+      "control_msgs": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "control_msgs"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "geometry_msgs": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "geometry_msgs"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "moveit_core": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "moveit_core"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "moveit_ros_move_group": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "moveit_ros_move_group"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "panda_vla_adapter": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "panda_vla_adapter"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 1,
+        "stderr": "Package not found",
+        "stdout": "",
+        "timed_out": false
+      },
+      "rclpy": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "rclpy"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "sensor_msgs": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "sensor_msgs"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "std_msgs": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "std_msgs"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "tf2_ros": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "tf2_ros"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      },
+      "trajectory_msgs": {
+        "command": [
+          "ros2",
+          "pkg",
+          "prefix",
+          "trajectory_msgs"
+        ],
+        "resolved_executable": "/opt/ros/humble/bin/ros2",
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "/opt/ros/humble",
+        "timed_out": false
+      }
+    },
+    "ros2_executable": "/opt/ros/humble/bin/ros2"
+  },
+  "schema": "convey-terminal-environment-audit-v1",
+  "side_effects": {
+    "native_isaac_modules_imported": false,
+    "ros_graph_queried": false,
+    "runtime_started": false
+  },
+  "source_and_install": {
+    "declared_python_imports": [
+      {
+        "imports": [
+          "argparse",
+          "atexit",
+          "isaaclab",
+          "isaacsim",
+          "json",
+          "omni",
+          "os",
+          "p4b_camera_shm",
+          "pathlib",
+          "pxr",
+          "sys",
+          "time",
+          "vlm_cfg",
+          "vlm_cfg_calib",
+          "vlm_cfg_q2s1",
+          "vlm_cfg_q2s2"
+        ],
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vlm_stereo_sim.py"
+      },
+      {
+        "imports": [
+          "collections",
+          "control_msgs",
+          "enum",
+          "math",
+          "rclpy",
+          "sensor_msgs",
+          "std_srvs",
+          "threading",
+          "time",
+          "trajectory_msgs"
+        ],
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/panda_bridge.py"
+      },
+      {
+        "imports": [
+          "PIL",
+          "__future__",
+          "collections",
+          "csv",
+          "cv2",
+          "cv_bridge",
+          "datetime",
+          "huggingface_hub",
+          "json",
+          "numpy",
+          "open3d",
+          "os",
+          "p4b_camera_shm_relay",
+          "pathlib",
+          "queue",
+          "rclpy",
+          "re",
+          "scipy",
+          "sensor_msgs",
+          "std_msgs",
+          "threading",
+          "time",
+          "torch",
+          "transformers",
+          "typing",
+          "vla_policy_helpers"
+        ],
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_agent.py"
+      },
+      {
+        "imports": [
+          "__future__",
+          "math",
+          "os",
+          "pathlib",
+          "re",
+          "typing"
+        ],
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_policy_helpers.py"
+      },
+      {
+        "imports": [
+          "argparse",
+          "copy",
+          "csv",
+          "json",
+          "math",
+          "numpy",
+          "os",
+          "pandas",
+          "pathlib",
+          "queue",
+          "rclpy",
+          "scipy",
+          "std_msgs",
+          "tf2_ros",
+          "threading",
+          "time",
+          "vla_policy_helpers"
+        ],
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/experiments_Q2.py"
+      },
+      {
+        "imports": [
+          "launch",
+          "launch_ros",
+          "moveit_configs_utils"
+        ],
+        "path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/launch/panda_moveit.launch.py"
+      }
+    ],
+    "files": [
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o775",
+        "mtime_utc": "2026-03-06T06:15:41.938802+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/isaaclab.sh",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/isaaclab.sh",
+        "sha256": "544254899603416e3d1a1c4fab7a0d50bbe124e40a0bacbc24efe4045eabfe4f",
+        "size_bytes": 30278
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-14T12:05:44.875608+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vlm_stereo_sim.py",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vlm_stereo_sim.py",
+        "sha256": "6223f964089204db9d89b11e7ce03e7532493a0b446120e7f0646a470644298c",
+        "size_bytes": 15006
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-11T08:56:49.464315+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/panda_bridge.py",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/panda_bridge.py",
+        "sha256": "91f7b6b962e601071925a389ee2578db929f97095499abc92bfed4d345f916ce",
+        "size_bytes": 86358
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-15T01:44:06.836627+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_agent.py",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_agent.py",
+        "sha256": "b4014698e91149fd5a38c2de05adf5f4178cfe84b33f6badee24a585c9cd5fc8",
+        "size_bytes": 123573
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-15T01:44:06.736627+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_policy_helpers.py",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/vla_policy_helpers.py",
+        "sha256": "15952261abf3aba4ac98037fc63be58daf934e471fe2aa1d3dd856a882cb5569",
+        "size_bytes": 16220
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-14T03:25:16.690686+00:00",
+        "path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/experiments_Q2.py",
+        "resolved_path": "${CONVEY_ISAACLAB_ROOT}/vlm_panda/experiments_Q2.py",
+        "sha256": "ad1ea976a35f38f37bb224c0ece02bade75d674921854f0f5e66ce58ae24c090",
+        "size_bytes": 76891
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-15T01:44:07.088625+00:00",
+        "path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/src/vla_adapter.cpp",
+        "resolved_path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/src/vla_adapter.cpp",
+        "sha256": "b2fc00e15be34120ec0841803132915e2868b19e9f471315bef79e6bcb9a13b7",
+        "size_bytes": 176485
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-14T12:06:28.199267+00:00",
+        "path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/include/vla_moveit_adapter/vla_adapter.hpp",
+        "resolved_path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/include/vla_moveit_adapter/vla_adapter.hpp",
+        "sha256": "3ccf9ec9dcb6ee8fabdabae141bb19f97cc56e74085b8df2a7535b43282a1bcb",
+        "size_bytes": 16382
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "is_symlink": false,
+        "mode_octal": "0o664",
+        "mtime_utc": "2026-08-14T12:06:28.267267+00:00",
+        "path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/launch/panda_moveit.launch.py",
+        "resolved_path": "${CONVEY_MOVEIT_ROOT}/src/panda_vla_adapter/launch/panda_moveit.launch.py",
+        "sha256": "083b0fd91aafef69fb51df10b645c7322ce6ab94751bf375042dbadeee2c45b4",
+        "size_bytes": 8676
+      }
+    ]
+  }
+}

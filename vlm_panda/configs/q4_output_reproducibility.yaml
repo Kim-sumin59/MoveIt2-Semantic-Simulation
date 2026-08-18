@@ -1,0 +1,205 @@
+experiment:
+  name: "Q4 — Production PaliGemma Output Distribution and Reproducibility"
+  schema_version: 3
+  seed: 404
+  # Direct invocations resolve this relative to the Isaac Lab repository.
+  # q4_runner.py always passes an explicit --output-root.
+  output_root: q4_data
+  baseline_repeat_count_total: 5
+  settle_render_frames: 20
+  resume: true
+  overwrite: false
+  atomic_write: true
+  bootstrap_iterations: 2000
+  bootstrap_seed: 404
+
+objects:
+  - id: mustard
+    display_name: mustard bottle
+    prim_path: /World/envs/env_0/Mustard
+    scene_key: mustard
+    production_initial_position: null
+    production_fixed_orientation: null
+  - id: mug
+    display_name: mug
+    prim_path: /World/envs/env_0/Mug
+    scene_key: mug
+    production_initial_position: null
+    production_fixed_orientation: null
+  - id: plate
+    display_name: plate
+    prim_path: /World/envs/env_0/Plate
+    semantic_prim_path: /World/envs/env_0/Plate/beaker_500ml/beaker
+    surrogate_asset_interpretation: flattened_beaker_plate
+    scene_key: plate
+    production_initial_position: null
+    production_fixed_orientation: null
+  - id: spam
+    display_name: Spam can
+    prim_path: /World/envs/env_0/SpamMeatCan
+    scene_key: spam_meat_can
+    production_initial_position: null
+    production_fixed_orientation: null
+  - id: banana
+    display_name: banana
+    prim_path: /World/envs/env_0/Banana
+    scene_key: banana
+    production_initial_position: null
+    production_fixed_orientation: null
+
+slots:
+  - {id: P0, semantic_name: left_front, frame_id: world, position_xyz: null, production_source_object: mustard}
+  - {id: P1, semantic_name: left_back, frame_id: world, position_xyz: null, production_source_object: mug}
+  - {id: P2, semantic_name: center, frame_id: world, position_xyz: null, production_source_object: plate}
+  - {id: P3, semantic_name: right_back, frame_id: world, position_xyz: null, production_source_object: spam}
+  - {id: P4, semantic_name: right_front, frame_id: world, position_xyz: null, production_source_object: banana}
+
+slot_coordinate_policy:
+  mode: zigzag_y_spread_v1
+  modified_slot_ids: [P0, P1, P2, P3, P4]
+  original_slot_positions_xy:
+    P0: [0.278331995010376, 0.13391128182411194]
+    P1: [0.3645707070827484, -0.21928714215755463]
+    P2: [0.5325173139572144, 0.2296382039785385]
+    P3: [0.55, -0.44900381565093994]
+    P4: [0.55, -0.040628716349601746]
+  final_slot_positions_xy:
+    P0: [0.30, 0.40]
+    P1: [0.53, 0.20]
+    P2: [0.30, 0.00]
+    P3: [0.53, -0.20]
+    P4: [0.30, -0.40]
+  slot_x_max_m: 0.53
+  slot_y_min_m: -0.40
+  slot_y_max_m: 0.40
+  slot_adjustment_reason: reduce_table_edge_interaction_and_image_space_object_crowding
+  object_specific_slot_override: false
+  orientation_policy: preserve_object_production_orientation
+  support_z_policy: preserve_object_production_support_z
+  scene_center_policy: preserve_pre_adjustment_slot_center
+
+startup_physics_bootstrap:
+  enabled: true
+  mode: fixed_discarded_steps
+  discarded_steps: 2
+  render: true
+  discard_outputs: true
+  require_raw_physx_view: true
+  require_finite_pose: true
+  require_finite_velocity: true
+
+layouts:
+  - layout_id: 0
+    slot_to_object: {P0: mustard, P1: mug, P2: plate, P3: spam, P4: banana}
+  - layout_id: 1
+    slot_to_object: {P0: banana, P1: mustard, P2: mug, P3: plate, P4: spam}
+  - layout_id: 2
+    slot_to_object: {P0: spam, P1: banana, P2: mustard, P3: mug, P4: plate}
+  - layout_id: 3
+    slot_to_object: {P0: plate, P1: spam, P2: banana, P3: mustard, P4: mug}
+  - layout_id: 4
+    slot_to_object: {P0: mug, P1: plate, P2: spam, P3: banana, P4: mustard}
+
+camera:
+  prim_path: /World/envs/env_0/WorldCamera_Right
+  baseline_pose_source: production_scene_actual_pose
+  baseline_position: [0.5, 1.5, 1.0]
+  baseline_orientation: [0.0, 0.0, -0.887, 0.462]
+  production_pitch_correction_deg: -1.0
+  resolution: [640, 480]
+  intrinsics:
+    focal_length_mm: 24.0
+    horizontal_aperture_mm: 20.955
+    fx_px: 732.9992841803867
+    fy_px: 732.9992841803867
+    cx_px: 320.0
+    cy_px: 240.0
+  look_at_target_source: pre_adjustment_resolved_slot_position_mean
+  elevated_delta_z_m: 0.08
+  yaw_orbit_deg: 10.0
+
+visual_conditions:
+  - {id: baseline, kind: baseline}
+  - {id: yaw_plus_10, kind: yaw_orbit, yaw_deg: 10.0}
+  - {id: yaw_minus_10, kind: yaw_orbit, yaw_deg: -10.0}
+  - {id: elevated_view, kind: elevated, delta_z_m: 0.08}
+  - {id: low_illumination, kind: low_illumination, intensity_scale: 0.60}
+
+lighting:
+  discovery_mode: mutable_usdlux_intensity_attributes
+  selected_light_prims: []
+  low_illumination_scale: 0.60
+
+capture:
+  rgb_camera: right
+  save_right_rgb: true
+  save_right_depth: true
+  save_instance_segmentation: true
+  save_bbox_2d_tight: true
+  image_format: png
+  depth_format: npy
+  minimum_bbox_area_px: 64
+  minimum_visible_fraction: 0.05
+  image_space_overlap_policy: diagnostic_only
+  plate_connected_geometry_validation_mode: manual_instance_mask_and_contact_sheet_review
+  plate_connected_geometry_failure_code: PLATE_CONNECTED_GEOMETRY_PERSISTS
+  maximum_settle_position_error_m: 0.03
+  collision_validation_mode: not_evaluated
+  aabb_validation_enabled: false
+  operational_roi:
+    x: [0.0, 1.0]
+    y: [-0.7, 0.7]
+    z: [-0.05, 0.50]
+  settle_render_frames: 20
+
+stabilization:
+  duration_sec: 3.0
+  mode: fixed_duration
+  apply_once_per_layout: true
+  zero_velocity_before_stabilization: true
+  snapshot_final_pose: true
+  restore_snapshot_per_visual_condition: true
+  initial_spawn_offsets_m:
+    mustard: [0.0, 0.0, 0.0]
+    mug: [0.0, 0.0, 0.0]
+    plate: [0.0, 0.0, 0.0]
+    spam: [0.0, 0.0, 0.0]
+    banana: [0.0, 0.0, 0.0]
+
+dino:
+  model_id: IDEA-Research/grounding-dino-base
+  query: "object ."
+  score_threshold: 0.15
+  match_xy_max_m: 0.15
+  match_z_max_m: 0.15
+  bbox_margin_px: 10
+  local_files_only: true
+
+naming:
+  model_id: google/paligemma-3b-mix-224
+  prompt_source: vla_policy_helpers.NAMING_PROMPT
+  parser_source: vla_policy_helpers.parse_production_name
+  generation_source: vla_policy_helpers.PALIGEMMA_GENERATION_ARGUMENTS
+  local_files_only: true
+
+upright:
+  model_id: google/paligemma-3b-mix-224
+  prompt_source: vla_policy_helpers.UPRIGHT_PROMPT
+  parser_source: vla_policy_helpers.parse_production_upright
+  generation_source: vla_policy_helpers.PALIGEMMA_GENERATION_ARGUMENTS
+  local_files_only: true
+  crop_half_size_px: 64
+  output_size_px: 128
+  minimum_raw_crop_size_px: 32
+  centroid_source: isaac_gt_target_centroid
+
+normalization:
+  collapse_whitespace: true
+  lowercase: true
+  no_semantic_aliases: true
+
+analysis:
+  modal_tie_separator: "|"
+  entropy_base: 2
+  include_reference_layout_comparison: true
+  include_all_layout_pair_comparison: true
