@@ -12,6 +12,8 @@ Conda environments using [environment/CONDA_ENVIRONMENTS.md](environment/CONDA_E
 - [MoveIt2-Semantic-Contract](https://github.com/Kim-sumin59/MoveIt2-Semantic-Contract): MoveIt2 planner adapter and launch stack.
 - [MoveIt2-Semantic-Artifact](https://github.com/Kim-sumin59/MoveIt2-Semantic-Artifact): frozen evidence, analysis, and reproduction material.
 
+Run the following commands from the `MoveIt2-Semantic-Simulation` checkout to launch the Q3 scenario.
+
 ```bash
 cd ../MoveIt2-Semantic-Contract
 source ./setup_moveit2_semantic_contract.bash
